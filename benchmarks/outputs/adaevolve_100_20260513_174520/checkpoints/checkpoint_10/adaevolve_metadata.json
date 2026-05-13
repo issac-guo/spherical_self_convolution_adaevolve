@@ -1,0 +1,270 @@
+{
+  "num_islands": 6,
+  "current_island": 1,
+  "iteration_count": 9,
+  "global_best_score": 0.14532845004656073,
+  "decay": 0.9,
+  "intensity_min": 0.1,
+  "intensity_max": 0.7,
+  "migration_interval": 50,
+  "diversity_strategy_type": "metric",
+  "use_unified_archive": true,
+  "use_adaptive_search": true,
+  "use_ucb_selection": true,
+  "fixed_intensity": 0.4,
+  "adapter": {
+    "states": [
+      {
+        "accumulated_signal": 0.09999999999999998,
+        "best_score": 0.10551785045598888,
+        "improvement_count": 1,
+        "total_evaluations": 3,
+        "decay": 0.9,
+        "epsilon": 1e-08,
+        "intensity_min": 0.1,
+        "intensity_max": 0.7
+      },
+      {
+        "accumulated_signal": 0.09086444854643481,
+        "best_score": 0.11532845004656073,
+        "improvement_count": 1,
+        "total_evaluations": 2,
+        "decay": 0.9,
+        "epsilon": 1e-08,
+        "intensity_min": 0.1,
+        "intensity_max": 0.7
+      },
+      {
+        "accumulated_signal": 0.09999999999999998,
+        "best_score": 0.10551785045598888,
+        "improvement_count": 0,
+        "total_evaluations": 2,
+        "decay": 0.9,
+        "epsilon": 1e-08,
+        "intensity_min": 0.1,
+        "intensity_max": 0.7
+      },
+      {
+        "accumulated_signal": 0.09999999999999998,
+        "best_score": 0.10551785045598888,
+        "improvement_count": 0,
+        "total_evaluations": 0,
+        "decay": 0.9,
+        "epsilon": 1e-08,
+        "intensity_min": 0.1,
+        "intensity_max": 0.7
+      },
+      {
+        "accumulated_signal": 0.09999999999999998,
+        "best_score": 0.10551785045598888,
+        "improvement_count": 0,
+        "total_evaluations": 2,
+        "decay": 0.9,
+        "epsilon": 1e-08,
+        "intensity_min": 0.1,
+        "intensity_max": 0.7
+      },
+      {
+        "accumulated_signal": 0.10423460708594326,
+        "best_score": 0.14532845004656073,
+        "improvement_count": 1,
+        "total_evaluations": 2,
+        "decay": 0.9,
+        "epsilon": 1e-08,
+        "intensity_min": 0.1,
+        "intensity_max": 0.7
+      }
+    ],
+    "dimension_visits": [
+      3,
+      2,
+      2,
+      0,
+      2,
+      2
+    ],
+    "dimension_rewards": [
+      0.81,
+      0.08367815262135105,
+      0.0,
+      0.0,
+      0.0,
+      0.3451931949364398
+    ],
+    "decayed_visits": [
+      2.71,
+      1.9,
+      1.9,
+      0.0,
+      1.9,
+      1.9
+    ],
+    "global_best_score": 0.14532845004656073,
+    "ucb_exploration": 1.41,
+    "min_visits": 3,
+    "decay": 0.9,
+    "epsilon": 1e-08
+  },
+  "island_config_names": [
+    "balanced",
+    "balanced",
+    "balanced",
+    "balanced",
+    "balanced",
+    "balanced"
+  ],
+  "islands": [
+    [
+      "9aa24a99-43d8-4fae-8c4a-511a459cb2b4",
+      "bad984c7-4928-46b6-817c-a1af7ab86a2b",
+      "a36cdd79-8e0b-4a10-9ab0-887690acb820"
+    ],
+    [
+      "cae37ec4-c013-456d-b44f-1d1ee738dffa",
+      "86cfbb51-a82e-423f-a219-afff72fb51bd",
+      "51085efa-4ac5-4f15-9540-767ff85faaec"
+    ],
+    [
+      "6e7d1a80-1a3a-4046-bc63-0349531f3c38",
+      "02d88c37-2982-4542-9b8b-55801fee8b48",
+      "59292865-2f9d-4399-b8cb-225bc9631022"
+    ],
+    [
+      "66267c05-fd83-4ada-a231-f366029f8519"
+    ],
+    [
+      "2b641ef6-a098-433e-861f-b207839c47a4",
+      "4c9fe9e4-9d7c-485f-8178-206de2fcb64e",
+      "2a5ea6bf-a5ba-445c-8f06-de191171ff63"
+    ],
+    [
+      "b4425edf-0857-43af-a3e2-706ed8cf0cb0",
+      "a9501f5a-4e44-4d39-8f11-03255eb79c28",
+      "ff1f2645-7f1b-41cc-8e61-adc8f4b16ecc"
+    ]
+  ],
+  "archive_genealogies": [
+    {
+      "parents": {
+        "9aa24a99-43d8-4fae-8c4a-511a459cb2b4": [],
+        "bad984c7-4928-46b6-817c-a1af7ab86a2b": [
+          "9aa24a99-43d8-4fae-8c4a-511a459cb2b4"
+        ],
+        "a36cdd79-8e0b-4a10-9ab0-887690acb820": [
+          "9aa24a99-43d8-4fae-8c4a-511a459cb2b4"
+        ]
+      },
+      "children": {
+        "9aa24a99-43d8-4fae-8c4a-511a459cb2b4": [
+          "bad984c7-4928-46b6-817c-a1af7ab86a2b",
+          "a36cdd79-8e0b-4a10-9ab0-887690acb820"
+        ]
+      }
+    },
+    {
+      "parents": {
+        "cae37ec4-c013-456d-b44f-1d1ee738dffa": [],
+        "86cfbb51-a82e-423f-a219-afff72fb51bd": [
+          "cae37ec4-c013-456d-b44f-1d1ee738dffa"
+        ],
+        "51085efa-4ac5-4f15-9540-767ff85faaec": [
+          "cae37ec4-c013-456d-b44f-1d1ee738dffa"
+        ]
+      },
+      "children": {
+        "cae37ec4-c013-456d-b44f-1d1ee738dffa": [
+          "86cfbb51-a82e-423f-a219-afff72fb51bd",
+          "51085efa-4ac5-4f15-9540-767ff85faaec"
+        ]
+      }
+    },
+    {
+      "parents": {
+        "6e7d1a80-1a3a-4046-bc63-0349531f3c38": [],
+        "02d88c37-2982-4542-9b8b-55801fee8b48": [
+          "6e7d1a80-1a3a-4046-bc63-0349531f3c38"
+        ],
+        "59292865-2f9d-4399-b8cb-225bc9631022": [
+          "6e7d1a80-1a3a-4046-bc63-0349531f3c38"
+        ]
+      },
+      "children": {
+        "6e7d1a80-1a3a-4046-bc63-0349531f3c38": [
+          "02d88c37-2982-4542-9b8b-55801fee8b48",
+          "59292865-2f9d-4399-b8cb-225bc9631022"
+        ]
+      }
+    },
+    {
+      "parents": {
+        "66267c05-fd83-4ada-a231-f366029f8519": []
+      },
+      "children": {}
+    },
+    {
+      "parents": {
+        "2b641ef6-a098-433e-861f-b207839c47a4": [],
+        "4c9fe9e4-9d7c-485f-8178-206de2fcb64e": [
+          "2b641ef6-a098-433e-861f-b207839c47a4"
+        ],
+        "2a5ea6bf-a5ba-445c-8f06-de191171ff63": [
+          "4c9fe9e4-9d7c-485f-8178-206de2fcb64e"
+        ]
+      },
+      "children": {
+        "2b641ef6-a098-433e-861f-b207839c47a4": [
+          "4c9fe9e4-9d7c-485f-8178-206de2fcb64e"
+        ],
+        "4c9fe9e4-9d7c-485f-8178-206de2fcb64e": [
+          "2a5ea6bf-a5ba-445c-8f06-de191171ff63"
+        ]
+      }
+    },
+    {
+      "parents": {
+        "b4425edf-0857-43af-a3e2-706ed8cf0cb0": [],
+        "a9501f5a-4e44-4d39-8f11-03255eb79c28": [
+          "b4425edf-0857-43af-a3e2-706ed8cf0cb0"
+        ],
+        "ff1f2645-7f1b-41cc-8e61-adc8f4b16ecc": [
+          "b4425edf-0857-43af-a3e2-706ed8cf0cb0"
+        ]
+      },
+      "children": {
+        "b4425edf-0857-43af-a3e2-706ed8cf0cb0": [
+          "a9501f5a-4e44-4d39-8f11-03255eb79c28",
+          "ff1f2645-7f1b-41cc-8e61-adc8f4b16ecc"
+        ]
+      }
+    }
+  ],
+  "use_dynamic_islands": true,
+  "max_islands": 6,
+  "last_spawn_iteration": -30,
+  "use_paradigm_breakthrough": true,
+  "paradigm_tracker": {
+    "window_size": 10,
+    "improvement_threshold": 0.12,
+    "max_paradigm_uses": 2,
+    "max_tried_paradigms": 10,
+    "num_paradigms_to_generate": 3,
+    "improvement_history": [
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    "active_paradigms": [],
+    "paradigm_usage_counts": {},
+    "current_paradigm_index": 0,
+    "tried_paradigms": [],
+    "best_score_at_paradigm_gen": 0.0,
+    "best_score_during_paradigm": 0.0
+  }
+}

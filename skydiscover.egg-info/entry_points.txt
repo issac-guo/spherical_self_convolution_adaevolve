@@ -1,0 +1,3 @@
+[console_scripts]
+skydiscover-run = skydiscover.cli:main
+skydiscover-viewer = skydiscover.extras.monitor.viewer:main

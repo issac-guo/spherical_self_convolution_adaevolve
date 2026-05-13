@@ -1,0 +1,9 @@
+2026-05-13 21:44:20,277 - skydiscover.search.utils.logging_utils - INFO - Logging to /Users/issacguo/Desktop/spherical_self_convolution/benchmarks/analytical_ds/outputs/adaevolve_0_20260513_214419/logs/adaevolve_20260513_214420.log
+2026-05-13 21:44:20,277 - skydiscover.search.adaevolve.database - INFO - AdaEvolveDatabase initialized: num_islands=6, decay=0.9, intensity=[0.1, 0.7], migration=True (interval=50), unified_archive=True, adaptive_search=True, ucb_selection=True, dynamic_islands=True, paradigm_breakthrough=True, multiobjective=False
+2026-05-13 21:44:20,277 - skydiscover.runner - INFO - Runner ready: search=adaevolve, program=/Users/issacguo/Desktop/spherical_self_convolution/benchmarks/analytical_ds/initial_program.py
+2026-05-13 21:44:20,394 - skydiscover.llm - INFO - OpenAI LLM: deepseek-v4-pro
+2026-05-13 21:44:20,625 - skydiscover.evaluation.evaluator - INFO - Initialized evaluator with /Users/issacguo/Desktop/spherical_self_convolution/benchmarks/analytical_ds/evaluator.py
+2026-05-13 21:44:20,625 - skydiscover.search.default_discovery_controller - INFO - DiscoveryController initialized: num_context_programs=4
+2026-05-13 21:44:20,669 - skydiscover.search.adaevolve.controller - INFO - Paradigm LLM: using guide_models [deepseek-v4-pro]
+2026-05-13 21:44:20,670 - skydiscover.search.adaevolve.controller - INFO - AdaEvolveController initialized (language=python, paradigm_breakthrough=True)
+2026-05-13 21:44:20,670 - skydiscover.runner - INFO - Adding initial program to database

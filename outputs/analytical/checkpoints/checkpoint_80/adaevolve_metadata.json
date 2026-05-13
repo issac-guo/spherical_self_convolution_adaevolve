@@ -1,0 +1,1002 @@
+{
+  "num_islands": 6,
+  "current_island": 5,
+  "iteration_count": 79,
+  "global_best_score": 0.9999999999999993,
+  "decay": 0.9,
+  "intensity_min": 0.1,
+  "intensity_max": 0.7,
+  "migration_interval": 50,
+  "diversity_strategy_type": "metric",
+  "use_unified_archive": true,
+  "use_adaptive_search": true,
+  "use_ucb_selection": true,
+  "fixed_intensity": 0.4,
+  "adapter": {
+    "states": [
+      {
+        "accumulated_signal": 0.2127456134185013,
+        "best_score": 0.9999999999999993,
+        "improvement_count": 6,
+        "total_evaluations": 16,
+        "decay": 0.9,
+        "epsilon": 1e-08,
+        "intensity_min": 0.1,
+        "intensity_max": 0.7
+      },
+      {
+        "accumulated_signal": 0.1856556325188575,
+        "best_score": 0.9999999999999993,
+        "improvement_count": 4,
+        "total_evaluations": 14,
+        "decay": 0.9,
+        "epsilon": 1e-08,
+        "intensity_min": 0.1,
+        "intensity_max": 0.7
+      },
+      {
+        "accumulated_signal": 0.2709999999999999,
+        "best_score": 0.8499999999299565,
+        "improvement_count": 2,
+        "total_evaluations": 14,
+        "decay": 0.9,
+        "epsilon": 1e-08,
+        "intensity_min": 0.1,
+        "intensity_max": 0.7
+      },
+      {
+        "accumulated_signal": 0.25454320932494917,
+        "best_score": 0.8499999999299565,
+        "improvement_count": 2,
+        "total_evaluations": 13,
+        "decay": 0.9,
+        "epsilon": 1e-08,
+        "intensity_min": 0.1,
+        "intensity_max": 0.7
+      },
+      {
+        "accumulated_signal": 0.24701418678135761,
+        "best_score": 0.9999999999999993,
+        "improvement_count": 2,
+        "total_evaluations": 13,
+        "decay": 0.9,
+        "epsilon": 1e-08,
+        "intensity_min": 0.1,
+        "intensity_max": 0.7
+      },
+      {
+        "accumulated_signal": 0.2462073224891534,
+        "best_score": 0.9099999999999994,
+        "improvement_count": 3,
+        "total_evaluations": 15,
+        "decay": 0.9,
+        "epsilon": 1e-08,
+        "intensity_min": 0.1,
+        "intensity_max": 0.7
+      }
+    ],
+    "dimension_visits": [
+      16,
+      14,
+      14,
+      13,
+      13,
+      15
+    ],
+    "dimension_rewards": [
+      0.8286502872559485,
+      0.39872794731409333,
+      0.4201730546564939,
+      0.33902431083816553,
+      0.33926398157485843,
+      0.5242215019897909
+    ],
+    "decayed_visits": [
+      8.14697981114816,
+      7.7123207545039,
+      7.7123207545039,
+      7.458134171671,
+      7.458134171671,
+      7.94108867905351
+    ],
+    "global_best_score": 0.9999999999999993,
+    "ucb_exploration": 1.41,
+    "min_visits": 3,
+    "decay": 0.9,
+    "epsilon": 1e-08
+  },
+  "island_config_names": [
+    "balanced",
+    "balanced",
+    "balanced",
+    "balanced",
+    "balanced",
+    "balanced"
+  ],
+  "islands": [
+    [
+      "35eedc27-e73f-4cca-9883-eb6426702792",
+      "29e324ea-03d4-4542-922f-9b8466209236",
+      "01b7b729-68ec-47a5-b8c9-06cbab8a6d58",
+      "a1551646-f901-476c-a944-94ff5e9ea0b1",
+      "36f71c89-5547-4459-bd1d-4fb24e05be8d",
+      "c3baa5af-5e50-4bc2-9b7a-0cec975d4425",
+      "11824edf-1fbe-4277-8aaf-5f5c394e24af",
+      "42130241-9297-411f-82f4-4b397c62964d",
+      "0159597c-a96d-434b-bb30-3f3cd24d106a",
+      "1412f26c-ab56-4588-90c2-a1d0579ded17",
+      "168ce65a-917f-4d1f-b23f-e93f0ec09429",
+      "19249aeb-21db-4d9a-9d35-ce8b08be4279",
+      "6e41966c-2faf-4e5e-b711-79d5c8f8da5f",
+      "0a4b85ff-6e97-458e-aa5f-da11b5246fa8",
+      "e1a66e65-295a-40d2-ab77-305cf52b5b69",
+      "9095beee-563e-4639-a008-953f2b74a13b",
+      "dfd30b87-117e-4fa6-b3ca-f72ccc60a331",
+      "08435212-af64-4cd1-b3a7-bdc616bbe92a",
+      "bc2e7438-fcda-4886-a803-ce02d2f109ef"
+    ],
+    [
+      "d72ea35f-92ea-4c26-bed5-9d85b6a63c2f",
+      "4645df34-f044-4f99-86ab-63b41a0bede1",
+      "d46d5dd0-1901-4d77-bf88-c20eaeb7e7fc",
+      "de24c975-2aeb-47a6-b838-9e409a099f01",
+      "1cc38127-50a4-43d6-b5cc-47591deb46e5",
+      "6595213c-a00c-4bf0-b31a-5e8e6144d291",
+      "1a88ecab-699a-4d14-994d-3a227f314577",
+      "242f2535-a98c-41e2-8437-ea7df03cc36f",
+      "0b80d99f-ac67-4ec3-90b5-cb03737dc947",
+      "65a01dcd-52cf-4cf9-bffe-c7abbe1a924f",
+      "753b6969-9d2e-4082-91ce-38fd8c17d650",
+      "dcc3a5fa-d7aa-4afe-bcb7-01727ffe3417",
+      "0bcb1029-cbeb-4f57-82a7-d851e516b432",
+      "e33d9a09-37d3-40fa-8e8e-c73d7028080a",
+      "2ad8ad86-5554-4e6d-92e2-4191aac9df2d",
+      "ce9eaf16-9f73-4b1d-a75b-2ae3c8d40d29",
+      "ebb3d32a-e55a-405f-ad79-fa4ac24d9566",
+      "11f8d5f2-04a3-492c-9f27-d6cce525e3ee",
+      "c360841b-b889-4eb9-9ff1-9a916729633f"
+    ],
+    [
+      "8e6ad8a8-8c66-46f7-b0ef-348bc27dcebc",
+      "3ff24b0e-d461-4841-b4b3-23014ae918a4",
+      "38b21022-8920-4be9-b644-bb42f1b51832",
+      "20b26a68-f6b3-4360-a25e-7570d877aa52",
+      "17eeb8e8-3203-4627-9d4f-73a112c88559",
+      "0201411c-7969-4a56-9b2a-79dfaf9db0f7",
+      "1fe34773-86b9-47bf-820b-7008f7f25fe9",
+      "3edd4bba-5e4b-45d1-a701-d600017ab2a9",
+      "769504ed-2f56-4bf9-9442-dbfe40840364",
+      "3c99fd30-4006-4f84-b889-0143f5bfd2ca",
+      "ebde5d30-3a14-4f85-93a9-254255b0def2",
+      "c084eaa9-5813-41d1-8e3a-e5e9d2876528",
+      "ccf57625-69a1-43b5-bdc7-23898c40fb1c",
+      "ef722c06-8e45-4104-9f8a-d0cd30c9272a",
+      "722950f3-1921-44e5-93ba-c989085dc34a"
+    ],
+    [
+      "092f62f5-0e6e-4b62-99b0-fa88e69c3570",
+      "f5ccde37-761e-4b7d-8197-915c1e312ba7",
+      "1674c1f6-f55b-419f-9842-73252a9853ee",
+      "f3d8a756-1436-4be9-b160-37409026cc9d",
+      "5106449b-f33d-40bd-a550-0cabd16e0c3c",
+      "cc8093ef-417e-4074-ba68-7c1b6fa6c57b",
+      "93b3db58-5812-4c6b-b125-a48cd6fb56b8",
+      "b1c3827e-47d6-44e4-8c40-2abcda419094",
+      "23d932e2-d935-4a5b-9f10-d4998260cf6c",
+      "1b1fd6b8-6fea-4f37-b32c-2c038427d8a6",
+      "e16eff5e-cf4d-4ed4-9c4c-21695f0480d5",
+      "fd060b13-208d-4969-9f9b-715a106d9117",
+      "1336915a-7ee5-4f48-990b-f32731a7b241",
+      "d9ce9225-b038-46ad-848b-e2fd3dd9a054",
+      "b99f561b-2046-4b74-812a-6f1db6077130",
+      "c982a56e-23be-493b-9923-e3467177f1fe",
+      "a3def1c1-c629-455d-b2b7-a2ba2e85eedd",
+      "73860b6b-6aa0-41ff-8ec8-3c33dcf3a7b1",
+      "47c8b142-a7f8-4c90-98c4-2ae931beb213"
+    ],
+    [
+      "c7f7ba20-04ca-4ac2-852a-5ca3aad975a2",
+      "e0383599-5525-4a26-ab2b-0095b4325bac",
+      "477e2631-59c7-4d71-a988-13de1ed4844e",
+      "b7b5089e-0a91-4342-af4a-85b56cd189f4",
+      "aa44246c-8711-4fbc-ba1c-1afa73521139",
+      "3a4b1a2c-e433-4446-9a38-4af2b885dc48",
+      "0cee0268-4a83-450f-b6d2-102ba5e78eb4",
+      "d0a54b66-1162-4f5b-9d6c-94a61e76ea61",
+      "f371b361-66fc-4dd7-873c-ab9bcede91b4",
+      "bb3f6cad-84e0-423d-892b-7b866f03669f",
+      "de7034cc-dbf7-4b66-9000-ccff3c0b69d6",
+      "60f4eb11-7806-4e50-ad46-cf87ecb2e722",
+      "6d62cc3a-9ad2-4cb3-be07-070feddbe20c",
+      "f52c210c-8612-4372-a512-2182d57984fb",
+      "949b5479-9426-4afa-93e2-5995490e0e44",
+      "90e541c0-d115-41ff-96b7-7dae5c1eeedd",
+      "b8b6fcaf-1595-4fe6-9904-9bc5628e3bf8",
+      "4e0a3c29-f49f-4d1d-b6aa-15866f92c306",
+      "2f192de5-f041-4be3-8517-9d8a287ce03d"
+    ],
+    [
+      "f7dcab1a-2fbf-4a0b-806f-7211b17ad8b9",
+      "cf356965-fb15-4f23-836f-daa76e0de73a",
+      "74f43319-9b5f-4c2b-b24b-5a6df63640c2",
+      "1deb5eda-5923-45df-a655-5bfbb3cc063c",
+      "09641af1-4820-463b-b7ca-94f071d0fd95",
+      "26e08cf6-cf10-454e-bf41-d993bdbaf446",
+      "4b01b180-6991-454c-a656-7cc8b7b7397b",
+      "29a6e1d6-3f26-4af6-9b1d-7255f642566c",
+      "c4dc3253-5260-4c81-9fd3-fe71ac8ffd57",
+      "5626cc0c-9e65-484d-8a34-4e5a4f27a506",
+      "1b7b9563-e926-496c-ac2c-1fe57b3ffb85",
+      "3d24eae9-c267-4210-9a8f-2c1dbc079cb5",
+      "198d7c84-b5f0-4fb7-9298-5911d14e3905",
+      "5134ce7a-4a2b-4e33-9329-25567437ed75",
+      "3da057df-4609-4930-99e8-397a1d3cc4c6",
+      "d3ca65bd-e586-4781-983d-a8a1a815c218",
+      "dde94342-df1a-4176-bf6b-fc34994c967b",
+      "04e1fede-4e47-42cd-be76-93d5371eb25d",
+      "4a796c2d-ac1b-45a0-af25-c39a6d23980e",
+      "add89723-3a4d-4b3c-b5f5-dbddecd0668d"
+    ]
+  ],
+  "archive_genealogies": [
+    {
+      "parents": {
+        "35eedc27-e73f-4cca-9883-eb6426702792": [],
+        "29e324ea-03d4-4542-922f-9b8466209236": [
+          "35eedc27-e73f-4cca-9883-eb6426702792"
+        ],
+        "01b7b729-68ec-47a5-b8c9-06cbab8a6d58": [
+          "e0383599-5525-4a26-ab2b-0095b4325bac"
+        ],
+        "a1551646-f901-476c-a944-94ff5e9ea0b1": [
+          "e0383599-5525-4a26-ab2b-0095b4325bac"
+        ],
+        "36f71c89-5547-4459-bd1d-4fb24e05be8d": [
+          "e0383599-5525-4a26-ab2b-0095b4325bac"
+        ],
+        "c3baa5af-5e50-4bc2-9b7a-0cec975d4425": [
+          "09641af1-4820-463b-b7ca-94f071d0fd95"
+        ],
+        "11824edf-1fbe-4277-8aaf-5f5c394e24af": [
+          "09641af1-4820-463b-b7ca-94f071d0fd95"
+        ],
+        "42130241-9297-411f-82f4-4b397c62964d": [
+          "09641af1-4820-463b-b7ca-94f071d0fd95"
+        ],
+        "0159597c-a96d-434b-bb30-3f3cd24d106a": [
+          "1fe34773-86b9-47bf-820b-7008f7f25fe9"
+        ],
+        "1412f26c-ab56-4588-90c2-a1d0579ded17": [
+          "1fe34773-86b9-47bf-820b-7008f7f25fe9"
+        ],
+        "168ce65a-917f-4d1f-b23f-e93f0ec09429": [
+          "3d24eae9-c267-4210-9a8f-2c1dbc079cb5"
+        ],
+        "19249aeb-21db-4d9a-9d35-ce8b08be4279": [
+          "198d7c84-b5f0-4fb7-9298-5911d14e3905"
+        ],
+        "6e41966c-2faf-4e5e-b711-79d5c8f8da5f": [
+          "5134ce7a-4a2b-4e33-9329-25567437ed75"
+        ],
+        "0a4b85ff-6e97-458e-aa5f-da11b5246fa8": [
+          "1412f26c-ab56-4588-90c2-a1d0579ded17"
+        ],
+        "e1a66e65-295a-40d2-ab77-305cf52b5b69": [
+          "949b5479-9426-4afa-93e2-5995490e0e44"
+        ],
+        "9095beee-563e-4639-a008-953f2b74a13b": [
+          "949b5479-9426-4afa-93e2-5995490e0e44"
+        ],
+        "dfd30b87-117e-4fa6-b3ca-f72ccc60a331": [
+          "949b5479-9426-4afa-93e2-5995490e0e44"
+        ],
+        "08435212-af64-4cd1-b3a7-bdc616bbe92a": [
+          "949b5479-9426-4afa-93e2-5995490e0e44"
+        ],
+        "bc2e7438-fcda-4886-a803-ce02d2f109ef": [
+          "949b5479-9426-4afa-93e2-5995490e0e44"
+        ]
+      },
+      "children": {
+        "35eedc27-e73f-4cca-9883-eb6426702792": [
+          "29e324ea-03d4-4542-922f-9b8466209236"
+        ],
+        "e0383599-5525-4a26-ab2b-0095b4325bac": [
+          "01b7b729-68ec-47a5-b8c9-06cbab8a6d58",
+          "a1551646-f901-476c-a944-94ff5e9ea0b1",
+          "36f71c89-5547-4459-bd1d-4fb24e05be8d"
+        ],
+        "09641af1-4820-463b-b7ca-94f071d0fd95": [
+          "c3baa5af-5e50-4bc2-9b7a-0cec975d4425",
+          "11824edf-1fbe-4277-8aaf-5f5c394e24af",
+          "42130241-9297-411f-82f4-4b397c62964d"
+        ],
+        "1fe34773-86b9-47bf-820b-7008f7f25fe9": [
+          "0159597c-a96d-434b-bb30-3f3cd24d106a",
+          "1412f26c-ab56-4588-90c2-a1d0579ded17"
+        ],
+        "3d24eae9-c267-4210-9a8f-2c1dbc079cb5": [
+          "168ce65a-917f-4d1f-b23f-e93f0ec09429"
+        ],
+        "198d7c84-b5f0-4fb7-9298-5911d14e3905": [
+          "19249aeb-21db-4d9a-9d35-ce8b08be4279"
+        ],
+        "5134ce7a-4a2b-4e33-9329-25567437ed75": [
+          "6e41966c-2faf-4e5e-b711-79d5c8f8da5f"
+        ],
+        "1412f26c-ab56-4588-90c2-a1d0579ded17": [
+          "0a4b85ff-6e97-458e-aa5f-da11b5246fa8"
+        ],
+        "949b5479-9426-4afa-93e2-5995490e0e44": [
+          "e1a66e65-295a-40d2-ab77-305cf52b5b69",
+          "9095beee-563e-4639-a008-953f2b74a13b",
+          "dfd30b87-117e-4fa6-b3ca-f72ccc60a331",
+          "08435212-af64-4cd1-b3a7-bdc616bbe92a",
+          "bc2e7438-fcda-4886-a803-ce02d2f109ef"
+        ]
+      }
+    },
+    {
+      "parents": {
+        "d72ea35f-92ea-4c26-bed5-9d85b6a63c2f": [],
+        "4645df34-f044-4f99-86ab-63b41a0bede1": [
+          "d72ea35f-92ea-4c26-bed5-9d85b6a63c2f"
+        ],
+        "d46d5dd0-1901-4d77-bf88-c20eaeb7e7fc": [
+          "d72ea35f-92ea-4c26-bed5-9d85b6a63c2f"
+        ],
+        "de24c975-2aeb-47a6-b838-9e409a099f01": [
+          "d46d5dd0-1901-4d77-bf88-c20eaeb7e7fc"
+        ],
+        "1cc38127-50a4-43d6-b5cc-47591deb46e5": [
+          "e0383599-5525-4a26-ab2b-0095b4325bac"
+        ],
+        "6595213c-a00c-4bf0-b31a-5e8e6144d291": [
+          "09641af1-4820-463b-b7ca-94f071d0fd95"
+        ],
+        "1a88ecab-699a-4d14-994d-3a227f314577": [
+          "1fe34773-86b9-47bf-820b-7008f7f25fe9"
+        ],
+        "242f2535-a98c-41e2-8437-ea7df03cc36f": [
+          "1fe34773-86b9-47bf-820b-7008f7f25fe9"
+        ],
+        "0b80d99f-ac67-4ec3-90b5-cb03737dc947": [
+          "1412f26c-ab56-4588-90c2-a1d0579ded17"
+        ],
+        "65a01dcd-52cf-4cf9-bffe-c7abbe1a924f": [
+          "1412f26c-ab56-4588-90c2-a1d0579ded17"
+        ],
+        "753b6969-9d2e-4082-91ce-38fd8c17d650": [
+          "42130241-9297-411f-82f4-4b397c62964d"
+        ],
+        "dcc3a5fa-d7aa-4afe-bcb7-01727ffe3417": [
+          "01b7b729-68ec-47a5-b8c9-06cbab8a6d58"
+        ],
+        "0bcb1029-cbeb-4f57-82a7-d851e516b432": [
+          "36f71c89-5547-4459-bd1d-4fb24e05be8d"
+        ],
+        "e33d9a09-37d3-40fa-8e8e-c73d7028080a": [
+          "1412f26c-ab56-4588-90c2-a1d0579ded17"
+        ],
+        "2ad8ad86-5554-4e6d-92e2-4191aac9df2d": [
+          "949b5479-9426-4afa-93e2-5995490e0e44"
+        ],
+        "ce9eaf16-9f73-4b1d-a75b-2ae3c8d40d29": [
+          "949b5479-9426-4afa-93e2-5995490e0e44"
+        ],
+        "ebb3d32a-e55a-405f-ad79-fa4ac24d9566": [
+          "949b5479-9426-4afa-93e2-5995490e0e44"
+        ],
+        "11f8d5f2-04a3-492c-9f27-d6cce525e3ee": [
+          "949b5479-9426-4afa-93e2-5995490e0e44"
+        ],
+        "c360841b-b889-4eb9-9ff1-9a916729633f": [
+          "949b5479-9426-4afa-93e2-5995490e0e44"
+        ]
+      },
+      "children": {
+        "d72ea35f-92ea-4c26-bed5-9d85b6a63c2f": [
+          "4645df34-f044-4f99-86ab-63b41a0bede1",
+          "d46d5dd0-1901-4d77-bf88-c20eaeb7e7fc"
+        ],
+        "d46d5dd0-1901-4d77-bf88-c20eaeb7e7fc": [
+          "de24c975-2aeb-47a6-b838-9e409a099f01"
+        ],
+        "e0383599-5525-4a26-ab2b-0095b4325bac": [
+          "1cc38127-50a4-43d6-b5cc-47591deb46e5"
+        ],
+        "09641af1-4820-463b-b7ca-94f071d0fd95": [
+          "6595213c-a00c-4bf0-b31a-5e8e6144d291"
+        ],
+        "1fe34773-86b9-47bf-820b-7008f7f25fe9": [
+          "1a88ecab-699a-4d14-994d-3a227f314577",
+          "242f2535-a98c-41e2-8437-ea7df03cc36f"
+        ],
+        "1412f26c-ab56-4588-90c2-a1d0579ded17": [
+          "0b80d99f-ac67-4ec3-90b5-cb03737dc947",
+          "65a01dcd-52cf-4cf9-bffe-c7abbe1a924f",
+          "e33d9a09-37d3-40fa-8e8e-c73d7028080a"
+        ],
+        "42130241-9297-411f-82f4-4b397c62964d": [
+          "753b6969-9d2e-4082-91ce-38fd8c17d650"
+        ],
+        "01b7b729-68ec-47a5-b8c9-06cbab8a6d58": [
+          "dcc3a5fa-d7aa-4afe-bcb7-01727ffe3417"
+        ],
+        "36f71c89-5547-4459-bd1d-4fb24e05be8d": [
+          "0bcb1029-cbeb-4f57-82a7-d851e516b432"
+        ],
+        "949b5479-9426-4afa-93e2-5995490e0e44": [
+          "2ad8ad86-5554-4e6d-92e2-4191aac9df2d",
+          "ce9eaf16-9f73-4b1d-a75b-2ae3c8d40d29",
+          "ebb3d32a-e55a-405f-ad79-fa4ac24d9566",
+          "11f8d5f2-04a3-492c-9f27-d6cce525e3ee",
+          "c360841b-b889-4eb9-9ff1-9a916729633f"
+        ]
+      }
+    },
+    {
+      "parents": {
+        "8e6ad8a8-8c66-46f7-b0ef-348bc27dcebc": [],
+        "3ff24b0e-d461-4841-b4b3-23014ae918a4": [
+          "8e6ad8a8-8c66-46f7-b0ef-348bc27dcebc"
+        ],
+        "38b21022-8920-4be9-b644-bb42f1b51832": [
+          "8e6ad8a8-8c66-46f7-b0ef-348bc27dcebc"
+        ],
+        "20b26a68-f6b3-4360-a25e-7570d877aa52": [
+          "3ff24b0e-d461-4841-b4b3-23014ae918a4"
+        ],
+        "17eeb8e8-3203-4627-9d4f-73a112c88559": [
+          "e0383599-5525-4a26-ab2b-0095b4325bac"
+        ],
+        "0201411c-7969-4a56-9b2a-79dfaf9db0f7": [
+          "09641af1-4820-463b-b7ca-94f071d0fd95"
+        ],
+        "1fe34773-86b9-47bf-820b-7008f7f25fe9": [
+          "09641af1-4820-463b-b7ca-94f071d0fd95"
+        ],
+        "3edd4bba-5e4b-45d1-a701-d600017ab2a9": [
+          "1fe34773-86b9-47bf-820b-7008f7f25fe9"
+        ],
+        "769504ed-2f56-4bf9-9442-dbfe40840364": [
+          "1fe34773-86b9-47bf-820b-7008f7f25fe9"
+        ],
+        "3c99fd30-4006-4f84-b889-0143f5bfd2ca": [
+          "753b6969-9d2e-4082-91ce-38fd8c17d650"
+        ],
+        "ebde5d30-3a14-4f85-93a9-254255b0def2": [
+          "0b80d99f-ac67-4ec3-90b5-cb03737dc947"
+        ],
+        "c084eaa9-5813-41d1-8e3a-e5e9d2876528": [
+          "242f2535-a98c-41e2-8437-ea7df03cc36f"
+        ],
+        "ccf57625-69a1-43b5-bdc7-23898c40fb1c": [
+          "de24c975-2aeb-47a6-b838-9e409a099f01"
+        ],
+        "ef722c06-8e45-4104-9f8a-d0cd30c9272a": [
+          "1412f26c-ab56-4588-90c2-a1d0579ded17"
+        ],
+        "722950f3-1921-44e5-93ba-c989085dc34a": [
+          "949b5479-9426-4afa-93e2-5995490e0e44"
+        ]
+      },
+      "children": {
+        "8e6ad8a8-8c66-46f7-b0ef-348bc27dcebc": [
+          "3ff24b0e-d461-4841-b4b3-23014ae918a4",
+          "38b21022-8920-4be9-b644-bb42f1b51832"
+        ],
+        "3ff24b0e-d461-4841-b4b3-23014ae918a4": [
+          "20b26a68-f6b3-4360-a25e-7570d877aa52"
+        ],
+        "e0383599-5525-4a26-ab2b-0095b4325bac": [
+          "17eeb8e8-3203-4627-9d4f-73a112c88559"
+        ],
+        "09641af1-4820-463b-b7ca-94f071d0fd95": [
+          "0201411c-7969-4a56-9b2a-79dfaf9db0f7",
+          "1fe34773-86b9-47bf-820b-7008f7f25fe9"
+        ],
+        "1fe34773-86b9-47bf-820b-7008f7f25fe9": [
+          "3edd4bba-5e4b-45d1-a701-d600017ab2a9",
+          "769504ed-2f56-4bf9-9442-dbfe40840364"
+        ],
+        "753b6969-9d2e-4082-91ce-38fd8c17d650": [
+          "3c99fd30-4006-4f84-b889-0143f5bfd2ca"
+        ],
+        "0b80d99f-ac67-4ec3-90b5-cb03737dc947": [
+          "ebde5d30-3a14-4f85-93a9-254255b0def2"
+        ],
+        "242f2535-a98c-41e2-8437-ea7df03cc36f": [
+          "c084eaa9-5813-41d1-8e3a-e5e9d2876528"
+        ],
+        "de24c975-2aeb-47a6-b838-9e409a099f01": [
+          "ccf57625-69a1-43b5-bdc7-23898c40fb1c"
+        ],
+        "1412f26c-ab56-4588-90c2-a1d0579ded17": [
+          "ef722c06-8e45-4104-9f8a-d0cd30c9272a"
+        ],
+        "949b5479-9426-4afa-93e2-5995490e0e44": [
+          "722950f3-1921-44e5-93ba-c989085dc34a"
+        ]
+      }
+    },
+    {
+      "parents": {
+        "092f62f5-0e6e-4b62-99b0-fa88e69c3570": [],
+        "f5ccde37-761e-4b7d-8197-915c1e312ba7": [
+          "092f62f5-0e6e-4b62-99b0-fa88e69c3570"
+        ],
+        "1674c1f6-f55b-419f-9842-73252a9853ee": [
+          "f5ccde37-761e-4b7d-8197-915c1e312ba7"
+        ],
+        "f3d8a756-1436-4be9-b160-37409026cc9d": [
+          "f5ccde37-761e-4b7d-8197-915c1e312ba7"
+        ],
+        "5106449b-f33d-40bd-a550-0cabd16e0c3c": [
+          "e0383599-5525-4a26-ab2b-0095b4325bac"
+        ],
+        "cc8093ef-417e-4074-ba68-7c1b6fa6c57b": [
+          "09641af1-4820-463b-b7ca-94f071d0fd95"
+        ],
+        "93b3db58-5812-4c6b-b125-a48cd6fb56b8": [
+          "09641af1-4820-463b-b7ca-94f071d0fd95"
+        ],
+        "b1c3827e-47d6-44e4-8c40-2abcda419094": [
+          "1fe34773-86b9-47bf-820b-7008f7f25fe9"
+        ],
+        "23d932e2-d935-4a5b-9f10-d4998260cf6c": [
+          "1fe34773-86b9-47bf-820b-7008f7f25fe9"
+        ],
+        "1b1fd6b8-6fea-4f37-b32c-2c038427d8a6": [
+          "1fe34773-86b9-47bf-820b-7008f7f25fe9"
+        ],
+        "e16eff5e-cf4d-4ed4-9c4c-21695f0480d5": [
+          "3c99fd30-4006-4f84-b889-0143f5bfd2ca"
+        ],
+        "fd060b13-208d-4969-9f9b-715a106d9117": [
+          "ebde5d30-3a14-4f85-93a9-254255b0def2"
+        ],
+        "1336915a-7ee5-4f48-990b-f32731a7b241": [
+          "3ff24b0e-d461-4841-b4b3-23014ae918a4"
+        ],
+        "d9ce9225-b038-46ad-848b-e2fd3dd9a054": [
+          "c084eaa9-5813-41d1-8e3a-e5e9d2876528"
+        ],
+        "b99f561b-2046-4b74-812a-6f1db6077130": [
+          "1412f26c-ab56-4588-90c2-a1d0579ded17"
+        ],
+        "c982a56e-23be-493b-9923-e3467177f1fe": [
+          "949b5479-9426-4afa-93e2-5995490e0e44"
+        ],
+        "a3def1c1-c629-455d-b2b7-a2ba2e85eedd": [
+          "949b5479-9426-4afa-93e2-5995490e0e44"
+        ],
+        "73860b6b-6aa0-41ff-8ec8-3c33dcf3a7b1": [
+          "949b5479-9426-4afa-93e2-5995490e0e44"
+        ],
+        "47c8b142-a7f8-4c90-98c4-2ae931beb213": [
+          "949b5479-9426-4afa-93e2-5995490e0e44"
+        ]
+      },
+      "children": {
+        "092f62f5-0e6e-4b62-99b0-fa88e69c3570": [
+          "f5ccde37-761e-4b7d-8197-915c1e312ba7"
+        ],
+        "f5ccde37-761e-4b7d-8197-915c1e312ba7": [
+          "1674c1f6-f55b-419f-9842-73252a9853ee",
+          "f3d8a756-1436-4be9-b160-37409026cc9d"
+        ],
+        "e0383599-5525-4a26-ab2b-0095b4325bac": [
+          "5106449b-f33d-40bd-a550-0cabd16e0c3c"
+        ],
+        "09641af1-4820-463b-b7ca-94f071d0fd95": [
+          "cc8093ef-417e-4074-ba68-7c1b6fa6c57b",
+          "93b3db58-5812-4c6b-b125-a48cd6fb56b8"
+        ],
+        "1fe34773-86b9-47bf-820b-7008f7f25fe9": [
+          "b1c3827e-47d6-44e4-8c40-2abcda419094",
+          "23d932e2-d935-4a5b-9f10-d4998260cf6c",
+          "1b1fd6b8-6fea-4f37-b32c-2c038427d8a6"
+        ],
+        "3c99fd30-4006-4f84-b889-0143f5bfd2ca": [
+          "e16eff5e-cf4d-4ed4-9c4c-21695f0480d5"
+        ],
+        "ebde5d30-3a14-4f85-93a9-254255b0def2": [
+          "fd060b13-208d-4969-9f9b-715a106d9117"
+        ],
+        "3ff24b0e-d461-4841-b4b3-23014ae918a4": [
+          "1336915a-7ee5-4f48-990b-f32731a7b241"
+        ],
+        "c084eaa9-5813-41d1-8e3a-e5e9d2876528": [
+          "d9ce9225-b038-46ad-848b-e2fd3dd9a054"
+        ],
+        "1412f26c-ab56-4588-90c2-a1d0579ded17": [
+          "b99f561b-2046-4b74-812a-6f1db6077130"
+        ],
+        "949b5479-9426-4afa-93e2-5995490e0e44": [
+          "c982a56e-23be-493b-9923-e3467177f1fe",
+          "a3def1c1-c629-455d-b2b7-a2ba2e85eedd",
+          "73860b6b-6aa0-41ff-8ec8-3c33dcf3a7b1",
+          "47c8b142-a7f8-4c90-98c4-2ae931beb213"
+        ]
+      }
+    },
+    {
+      "parents": {
+        "c7f7ba20-04ca-4ac2-852a-5ca3aad975a2": [],
+        "e0383599-5525-4a26-ab2b-0095b4325bac": [
+          "c7f7ba20-04ca-4ac2-852a-5ca3aad975a2"
+        ],
+        "477e2631-59c7-4d71-a988-13de1ed4844e": [
+          "e0383599-5525-4a26-ab2b-0095b4325bac"
+        ],
+        "b7b5089e-0a91-4342-af4a-85b56cd189f4": [
+          "c7f7ba20-04ca-4ac2-852a-5ca3aad975a2"
+        ],
+        "aa44246c-8711-4fbc-ba1c-1afa73521139": [
+          "e0383599-5525-4a26-ab2b-0095b4325bac"
+        ],
+        "3a4b1a2c-e433-4446-9a38-4af2b885dc48": [
+          "09641af1-4820-463b-b7ca-94f071d0fd95"
+        ],
+        "0cee0268-4a83-450f-b6d2-102ba5e78eb4": [
+          "09641af1-4820-463b-b7ca-94f071d0fd95"
+        ],
+        "d0a54b66-1162-4f5b-9d6c-94a61e76ea61": [
+          "1fe34773-86b9-47bf-820b-7008f7f25fe9"
+        ],
+        "f371b361-66fc-4dd7-873c-ab9bcede91b4": [
+          "1412f26c-ab56-4588-90c2-a1d0579ded17"
+        ],
+        "bb3f6cad-84e0-423d-892b-7b866f03669f": [
+          "1b1fd6b8-6fea-4f37-b32c-2c038427d8a6"
+        ],
+        "de7034cc-dbf7-4b66-9000-ccff3c0b69d6": [
+          "e16eff5e-cf4d-4ed4-9c4c-21695f0480d5"
+        ],
+        "60f4eb11-7806-4e50-ad46-cf87ecb2e722": [
+          "fd060b13-208d-4969-9f9b-715a106d9117"
+        ],
+        "6d62cc3a-9ad2-4cb3-be07-070feddbe20c": [
+          "1336915a-7ee5-4f48-990b-f32731a7b241"
+        ],
+        "f52c210c-8612-4372-a512-2182d57984fb": [
+          "d9ce9225-b038-46ad-848b-e2fd3dd9a054"
+        ],
+        "949b5479-9426-4afa-93e2-5995490e0e44": [
+          "1412f26c-ab56-4588-90c2-a1d0579ded17"
+        ],
+        "90e541c0-d115-41ff-96b7-7dae5c1eeedd": [
+          "949b5479-9426-4afa-93e2-5995490e0e44"
+        ],
+        "b8b6fcaf-1595-4fe6-9904-9bc5628e3bf8": [
+          "949b5479-9426-4afa-93e2-5995490e0e44"
+        ],
+        "4e0a3c29-f49f-4d1d-b6aa-15866f92c306": [
+          "949b5479-9426-4afa-93e2-5995490e0e44"
+        ],
+        "2f192de5-f041-4be3-8517-9d8a287ce03d": [
+          "949b5479-9426-4afa-93e2-5995490e0e44"
+        ]
+      },
+      "children": {
+        "c7f7ba20-04ca-4ac2-852a-5ca3aad975a2": [
+          "e0383599-5525-4a26-ab2b-0095b4325bac",
+          "b7b5089e-0a91-4342-af4a-85b56cd189f4"
+        ],
+        "e0383599-5525-4a26-ab2b-0095b4325bac": [
+          "477e2631-59c7-4d71-a988-13de1ed4844e",
+          "aa44246c-8711-4fbc-ba1c-1afa73521139"
+        ],
+        "09641af1-4820-463b-b7ca-94f071d0fd95": [
+          "3a4b1a2c-e433-4446-9a38-4af2b885dc48",
+          "0cee0268-4a83-450f-b6d2-102ba5e78eb4"
+        ],
+        "1fe34773-86b9-47bf-820b-7008f7f25fe9": [
+          "d0a54b66-1162-4f5b-9d6c-94a61e76ea61"
+        ],
+        "1412f26c-ab56-4588-90c2-a1d0579ded17": [
+          "f371b361-66fc-4dd7-873c-ab9bcede91b4",
+          "949b5479-9426-4afa-93e2-5995490e0e44"
+        ],
+        "1b1fd6b8-6fea-4f37-b32c-2c038427d8a6": [
+          "bb3f6cad-84e0-423d-892b-7b866f03669f"
+        ],
+        "e16eff5e-cf4d-4ed4-9c4c-21695f0480d5": [
+          "de7034cc-dbf7-4b66-9000-ccff3c0b69d6"
+        ],
+        "fd060b13-208d-4969-9f9b-715a106d9117": [
+          "60f4eb11-7806-4e50-ad46-cf87ecb2e722"
+        ],
+        "1336915a-7ee5-4f48-990b-f32731a7b241": [
+          "6d62cc3a-9ad2-4cb3-be07-070feddbe20c"
+        ],
+        "d9ce9225-b038-46ad-848b-e2fd3dd9a054": [
+          "f52c210c-8612-4372-a512-2182d57984fb"
+        ],
+        "949b5479-9426-4afa-93e2-5995490e0e44": [
+          "90e541c0-d115-41ff-96b7-7dae5c1eeedd",
+          "b8b6fcaf-1595-4fe6-9904-9bc5628e3bf8",
+          "4e0a3c29-f49f-4d1d-b6aa-15866f92c306",
+          "2f192de5-f041-4be3-8517-9d8a287ce03d"
+        ]
+      }
+    },
+    {
+      "parents": {
+        "f7dcab1a-2fbf-4a0b-806f-7211b17ad8b9": [],
+        "cf356965-fb15-4f23-836f-daa76e0de73a": [
+          "f7dcab1a-2fbf-4a0b-806f-7211b17ad8b9"
+        ],
+        "74f43319-9b5f-4c2b-b24b-5a6df63640c2": [
+          "e0383599-5525-4a26-ab2b-0095b4325bac"
+        ],
+        "1deb5eda-5923-45df-a655-5bfbb3cc063c": [
+          "e0383599-5525-4a26-ab2b-0095b4325bac"
+        ],
+        "09641af1-4820-463b-b7ca-94f071d0fd95": [
+          "e0383599-5525-4a26-ab2b-0095b4325bac"
+        ],
+        "26e08cf6-cf10-454e-bf41-d993bdbaf446": [
+          "09641af1-4820-463b-b7ca-94f071d0fd95"
+        ],
+        "4b01b180-6991-454c-a656-7cc8b7b7397b": [
+          "09641af1-4820-463b-b7ca-94f071d0fd95"
+        ],
+        "29a6e1d6-3f26-4af6-9b1d-7255f642566c": [
+          "09641af1-4820-463b-b7ca-94f071d0fd95"
+        ],
+        "c4dc3253-5260-4c81-9fd3-fe71ac8ffd57": [
+          "1fe34773-86b9-47bf-820b-7008f7f25fe9"
+        ],
+        "5626cc0c-9e65-484d-8a34-4e5a4f27a506": [
+          "1412f26c-ab56-4588-90c2-a1d0579ded17"
+        ],
+        "1b7b9563-e926-496c-ac2c-1fe57b3ffb85": [
+          "de7034cc-dbf7-4b66-9000-ccff3c0b69d6"
+        ],
+        "3d24eae9-c267-4210-9a8f-2c1dbc079cb5": [
+          "60f4eb11-7806-4e50-ad46-cf87ecb2e722"
+        ],
+        "198d7c84-b5f0-4fb7-9298-5911d14e3905": [
+          "e0383599-5525-4a26-ab2b-0095b4325bac"
+        ],
+        "5134ce7a-4a2b-4e33-9329-25567437ed75": [
+          "6d62cc3a-9ad2-4cb3-be07-070feddbe20c"
+        ],
+        "3da057df-4609-4930-99e8-397a1d3cc4c6": [
+          "1412f26c-ab56-4588-90c2-a1d0579ded17"
+        ],
+        "d3ca65bd-e586-4781-983d-a8a1a815c218": [
+          "949b5479-9426-4afa-93e2-5995490e0e44"
+        ],
+        "dde94342-df1a-4176-bf6b-fc34994c967b": [
+          "949b5479-9426-4afa-93e2-5995490e0e44"
+        ],
+        "04e1fede-4e47-42cd-be76-93d5371eb25d": [
+          "949b5479-9426-4afa-93e2-5995490e0e44"
+        ],
+        "4a796c2d-ac1b-45a0-af25-c39a6d23980e": [
+          "949b5479-9426-4afa-93e2-5995490e0e44"
+        ],
+        "add89723-3a4d-4b3c-b5f5-dbddecd0668d": [
+          "949b5479-9426-4afa-93e2-5995490e0e44"
+        ]
+      },
+      "children": {
+        "f7dcab1a-2fbf-4a0b-806f-7211b17ad8b9": [
+          "cf356965-fb15-4f23-836f-daa76e0de73a"
+        ],
+        "e0383599-5525-4a26-ab2b-0095b4325bac": [
+          "74f43319-9b5f-4c2b-b24b-5a6df63640c2",
+          "1deb5eda-5923-45df-a655-5bfbb3cc063c",
+          "09641af1-4820-463b-b7ca-94f071d0fd95",
+          "198d7c84-b5f0-4fb7-9298-5911d14e3905"
+        ],
+        "09641af1-4820-463b-b7ca-94f071d0fd95": [
+          "26e08cf6-cf10-454e-bf41-d993bdbaf446",
+          "4b01b180-6991-454c-a656-7cc8b7b7397b",
+          "29a6e1d6-3f26-4af6-9b1d-7255f642566c"
+        ],
+        "1fe34773-86b9-47bf-820b-7008f7f25fe9": [
+          "c4dc3253-5260-4c81-9fd3-fe71ac8ffd57"
+        ],
+        "1412f26c-ab56-4588-90c2-a1d0579ded17": [
+          "5626cc0c-9e65-484d-8a34-4e5a4f27a506",
+          "3da057df-4609-4930-99e8-397a1d3cc4c6"
+        ],
+        "de7034cc-dbf7-4b66-9000-ccff3c0b69d6": [
+          "1b7b9563-e926-496c-ac2c-1fe57b3ffb85"
+        ],
+        "60f4eb11-7806-4e50-ad46-cf87ecb2e722": [
+          "3d24eae9-c267-4210-9a8f-2c1dbc079cb5"
+        ],
+        "6d62cc3a-9ad2-4cb3-be07-070feddbe20c": [
+          "5134ce7a-4a2b-4e33-9329-25567437ed75"
+        ],
+        "949b5479-9426-4afa-93e2-5995490e0e44": [
+          "d3ca65bd-e586-4781-983d-a8a1a815c218",
+          "dde94342-df1a-4176-bf6b-fc34994c967b",
+          "04e1fede-4e47-42cd-be76-93d5371eb25d",
+          "4a796c2d-ac1b-45a0-af25-c39a6d23980e",
+          "add89723-3a4d-4b3c-b5f5-dbddecd0668d"
+        ]
+      }
+    }
+  ],
+  "use_dynamic_islands": true,
+  "max_islands": 6,
+  "last_spawn_iteration": -30,
+  "use_paradigm_breakthrough": true,
+  "paradigm_tracker": {
+    "window_size": 10,
+    "improvement_threshold": 0.12,
+    "max_paradigm_uses": 2,
+    "max_tried_paradigms": 10,
+    "num_paradigms_to_generate": 3,
+    "improvement_history": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "active_paradigms": [
+      {
+        "idea": "Exact differential equation formulation solved via power series with analytically determined recurrence coefficients",
+        "description": "Derive the exact ordinary differential equation that I(N,\u03b1) satisfies with respect to \u03b1. Start by differentiating the integral definition with respect to \u03b1 and applying Leibniz rule. After careful manipulation of the trigonometric terms, you'll obtain a second-order ODE of the form: d\u00b2I/d\u03b1\u00b2 + p(\u03b1) dI/d\u03b1 + q(\u03b1)I = 0, where p(\u03b1) and q(\u03b1) are rational functions of trigonometric functions. The key innovation is to recognize that the coefficient functions can be expanded in power series around \u03b1=0, leading to a recurrence relation for the Taylor coefficients a_k where I(\u03b1) = \u03a3 a_k \u03b1^k. The recurrence coefficients can be determined EXACTLY by symbolic differentiation of the ODE coefficients and matching powers. This yields an EXACT power series solution with provable convergence radius. The recurrence relation for a_k is: a_{k+2} = -((k+1)p_0 a_{k+1} + \u03a3_{i+j=k} p_i a_{j+1} + \u03a3_{i+j=k} q_i a_j) / ((k+2)(k+1)), where p_i, q_i are the Taylor coefficients of p(\u03b1), q(\u03b1). The initial conditions a_0 = I(0), a_1 = I'(0) can be computed EXACTLY by evaluating the original integral at \u03b1=0 and \u03b1\u21920 using symmetry arguments.",
+        "what_to_optimize": "Focus on maximizing analytical rigor score by deriving the ODE completely symbolically using sympy, proving equivalence to the original integral, and establishing convergence bounds. The numerical accuracy will naturally follow from the exact series.",
+        "cautions": "The ODE derivation is algebraically intensive - use sympy's symbolic differentiation capabilities carefully. Handle the removable singularities at \u03b1=0 and \u03b1=\u03c0 by taking limits analytically before substituting. Ensure the recurrence relation is implemented with high precision (mpmath) to avoid error accumulation. The series may require many terms for large \u03b1 - use analytic continuation or transformation to shift the expansion point if needed.",
+        "approach_type": "sympy.series.series"
+      },
+      {
+        "idea": "Exact partial fraction decomposition integrated term-by-term using residue calculus",
+        "description": "Decompose the integrand into elementary fractions that can be integrated EXACTLY. The key observation is that both numerator and denominator are products of trigonometric functions. Use the identity: [1 - (-1)^N cos(N\u03c0x)]/(1-x\u00b2) = \u03a3_{k=1}^N c_k/(x - x_k) where x_k are the N simple poles given by the zeros of 1-(-1)^N cos(N\u03c0x). The coefficients c_k can be computed EXACTLY using residue calculus: c_k = lim_{x\u2192x_k} (x - x_k) f_N(x) = [(-1)^N N\u03c0 sin(N\u03c0x_k)]^{-1}. This EXACT partial fraction expansion transforms the double integral into a sum of elementary integrals: I(N,\u03b1) = \u03a3_{k,l} c_k c_l J_{kl}(\u03b1), where J_{kl}(\u03b1) = \u222b\u222b [sin(\u03b8) d\u03b8 d\u03c6] / [(cos(\u03b8)-x_k)(sin(\u03b8)cos(\u03c6)sin(\u03b1)+cos(\u03b8)cos(\u03b1)-x_l)]. Each J_{kl}(\u03b1) can be evaluated EXACTLY in closed form using the substitution u = cos(\u03b8) and the standard integral formula: \u222b du/(u-a)(u-b) = [ln|(u-a)/(u-b)|]/(a-b). The angular \u03c6 integral can be performed analytically using standard results for rational functions of sin(\u03c6) and cos(\u03c6). The final result is an EXACT finite sum of elementary functions (logarithms and arctangents).",
+        "what_to_optimize": "Maximize analytical rigor by providing a complete closed-form expression (no infinite series). Each step must be justified: the partial fraction decomposition, the evaluation of J_{kl}(\u03b1), and the final summation. The numerical evaluation should just be direct evaluation of the closed-form formula.",
+        "cautions": "The partial fraction decomposition requires finding all N poles of f_N(x) - solve 1-(-1)^N cos(N\u03c0x) = 0 exactly. The poles are at x_k = cos(k\u03c0/N) for k=0,...,N-1. Handle the removable singularities carefully by taking limits. The double integral J_{kl}(\u03b1) requires careful case analysis depending on whether x_k and x_l are within the integration domain. Use high-precision arithmetic (mpmath) for the final numerical evaluation of logarithms and arctangents to avoid catastrophic cancellation.",
+        "approach_type": "sympy.apart.apart"
+      },
+      {
+        "idea": "Discrete generating function with exact coefficient extraction via contour integration",
+        "description": "Construct a discrete generating function G(z) = \u03a3_{N\u22650} I(N,\u03b1) z^N that captures the N-dependence of the integral. The key insight is that the factor [1-(-1)^N cos(N\u03c0x)] in the integrand has a simple generating function: \u03a3_{N\u22650} [1-(-1)^N cos(N\u03c0x)] z^N = 1/(1-z) - Re[1/(1+ze^{i\u03c0x})]. Swap the order of summation and integration (justified by uniform convergence) to obtain: G(z) = \u222b\u222b sin(\u03b8) d\u03b8 d\u03c6 / [(1-z\u00b2cos\u00b2\u03b8)(1 - (sin\u03b8cos\u03c6sin\u03b1 + cos\u03b8cos\u03b1)\u00b2)] * [some elementary function of z, \u03b8, \u03c6]. The remarkable property is that the \u03b1-dependence and N-dependence SEPARATE in the generating function. The integral over \u03b8 and \u03c6 can now be performed EXACTLY for fixed z (not depending on N) using standard techniques for rational functions of trigonometric functions. The result is G(z) in closed form as a rational function involving elliptic integrals or elementary functions. Finally, extract the coefficient I(N,\u03b1) = [z^N] G(z) EXACTLY using the Cauchy integral formula: I(N,\u03b1) = (1/2\u03c0i) \u222e G(z)/z^{N+1} dz, where the contour encloses the origin. This contour integral can be evaluated EXACTLY by residue calculus, summing contributions from all poles of G(z). Each pole contributes an elementary term involving derivatives of G(z), yielding a finite sum exact expression for I(N,\u03b1).",
+        "what_to_optimize": "Maximize analytical rigor by deriving G(z) in closed form, proving the coefficient extraction formula rigorously, and evaluating the residue sum exactly. The approach should provide a true finite-sum closed-form expression for I(N,\u03b1). Numerical evaluation should just be computing the residue sum with high precision.",
+        "cautions": "Justifying the interchange of summation and integration requires careful convergence analysis - use the Weierstrass M-test. The generating function G(z) may have branch cuts - choose the contour carefully to avoid them. The residue calculus requires finding all poles of G(z) and computing their residues exactly using symbolic differentiation. For large N, numerical evaluation of the residue sum may suffer from cancellation - use arbitrary precision (mpmath) and possibly Kahan summation. The method is mathematically sophisticated - implement step-by-step with rigorous justification at each stage.",
+        "approach_type": "sympy.summations.summation"
+      }
+    ],
+    "paradigm_usage_counts": {
+      "0": 1,
+      "1": 1
+    },
+    "current_paradigm_index": 2,
+    "tried_paradigms": [
+      {
+        "idea": "Chebyshev polynomial basis with exact coefficient recurrence via Clenshaw algorithm",
+        "description": "The current Gegenbauer approach suffers from ill-conditioning for large j. Use Chebyshev polynomials T_n(x) = cos(n arccos x) as basis instead - they have superior numerical stability and explicit coefficient formulas. Expand f_N(x) = \u03a3_{n=0}\u221e a_n T_n(x) where a_n = (2-\u03b4_{n0})/\u03c0 \u222b_{-1}^1 f_N(x) T_n(x)/\u221a(1-x\u00b2) dx. The key: this integral is an exact Fourier cosine transform after substitution x = cos \u03b8: a_n = (2-\u03b4_{n0})/\u03c0 \u222b_0^\u03c0 [1-(-1)^N cos(N\u03c0 cos \u03b8)]/(sin\u00b2\u03b8) cos(n\u03b8) sin \u03b8 d\u03b8. Using the identity cos(N\u03c0 cos \u03b8) = J_0(N\u03c0 sin \u03b8) + 2 \u03a3_{k=1}\u221e (-1)^k J_{2k}(N\u03c0 sin \u03b8) cos(2k\u03b8), the integral becomes a sum of exact Bessel integrals: \u222b_0^\u03c0 cos(m\u03b8) sin \u03b8 / sin\u00b2\u03b8 d\u03b8. Evaluate these via the recurrence I_m = I_{m-2} + 2/m for m \u2265 2 with I_0 = \u03c0, I_1 = 2. This gives an exact three-term recurrence for a_n. Then compute the convolution using the Clenshaw algorithm for stability: I(N,\u03b1) = \u03a3_{m,n} a_m a_n K_{mn}(\u03b1) where K_{mn} are exact kernel functions derived from the Chebyshev addition theorem.",
+        "what_to_optimize": "Numerical stability for large N via Clenshaw algorithm; elimination of tail sum cancellation; analytical rigor through exact Chebyshev coefficient recurrence",
+        "cautions": "The Chebyshev expansion requires handling the 1/sin\u00b2\u03b8 singularity carefully; use the recurrence in backward direction for n > N\u03c0; validate that the coefficient recurrence preserves orthogonality; implement the Clenshaw summation with compensated arithmetic for maximum precision; use mpmath for Bessel function evaluation when N\u03c0 > 100",
+        "approach_type": "numpy.polynomial.chebyshev.chebval",
+        "uses": 2,
+        "starting_score": 0.9999999999999993,
+        "ending_score": 0.9999999999999993,
+        "score_improvement": 0.0,
+        "outcome": "FAILED"
+      },
+      {
+        "idea": "Exact closed-form via elliptic integrals and Weierstrass substitution",
+        "description": "Transform the double integral using a strategic Weierstrass substitution that eliminates both denominators simultaneously. Let u = tan(\u03b8/2) and v = tan(\u03c6/2), then use the identity sin(\u03b8) = 2u/(1+u\u00b2) and cos(\u03b8) = (1-u\u00b2)/(1+u\u00b2). This converts the integral to a rational form that can be integrated exactly using complete elliptic integrals of the first and second kind. The key insight is recognizing that the integrand's singularities form a symmetric structure that maps to the standard elliptic integral form K(k) and E(k) after the substitution. Compute I(N,\u03b1) = \u03c0\u00b2[A\u00b7K(k) + B\u00b7E(k)] where A, B, k are exact functions of N and \u03b1 derived from the substitution.",
+        "what_to_optimize": "Analytical rigor score (30% weight) by providing true closed-form with standard special functions",
+        "cautions": "Must handle the modulus k > 1 cases using analytic continuation; ensure the transformation correctly handles the removable singularities at u=0 and u\u2192\u221e (corresponding to \u03b8=0,\u03c0); verify the integration limits map correctly to the elliptic integral parameter domain",
+        "approach_type": "scipy.special.ellipk ellipe",
+        "uses": 2,
+        "starting_score": 0.9999999999999993,
+        "ending_score": 0.9999999999999993,
+        "score_improvement": 0.0,
+        "outcome": "FAILED"
+      },
+      {
+        "idea": "Three-term recurrence via spherical harmonic ladder operators",
+        "description": "Derive an exact three-term recurrence relation in N for fixed \u03b1 using the differential equation structure. Start by noting that I(N,\u03b1) satisfies a second-order ODE in \u03b1 derived from the original integral's symmetry. Apply the spherical harmonic addition theorem to separate variables, then use raising/lowering operators L\u00b1 to connect I(N,\u03b1) to I(N\u00b11,\u03b1). The recurrence takes the form: A(N)\u00b7I(N+1,\u03b1) + B(N)\u00b7I(N,\u03b1) + C(N)\u00b7I(N-1,\u03b1) = 0, where A,B,C are explicit functions of N and cos(\u03b1). Compute I(0,\u03b1) and I(1,\u03b1) exactly using elementary integrals, then iterate up to desired N using exact rational arithmetic with mpmath.mpq for coefficients.",
+        "what_to_optimize": "Numerical stability for large N values where series summation suffers from cancellation",
+        "cautions": "Must prove the recurrence coefficients A,B,C are exact rational functions of N and cos(\u03b1); initialize with exact closed-forms for I(0,\u03b1) and I(1,\u03b1); use forward-backward refinement or Miller's algorithm for stability; verify the recurrence preserves orthogonality and boundary conditions at \u03b1=0,\u03c0",
+        "approach_type": "analytical.recurrence_ladder_operators",
+        "uses": 2,
+        "starting_score": 0.9999999999999993,
+        "ending_score": 0.9999999999999993,
+        "score_improvement": 0.0,
+        "outcome": "FAILED"
+      },
+      {
+        "idea": "Exponential generating function via complex Fourier analysis",
+        "description": "Construct the exponential generating function G(t,\u03b1) = \u03a3_{N\u22650} I(N,\u03b1) t^N/N! by interchanging summation and integration in the original definition. Recognize that the numerator factors [1-(-1)^N cos(N\u03c0x)] form geometric series in the complex plane. Use the identity \u03a3_{N\u22650} (-1)^N cos(N\u03c0x) t^N/N! = cosh(\u03c0x\u221at)cos(\u03c0\u221at). This reduces the double integral to a single integral over \u03b8 of a closed-form expression involving Bessel functions J\u2080. The final result is G(t,\u03b1) = 2\u03c0\u00b2\u00b7[J\u2080(\u03c0\u221at(1+cos\u03b1)) + J\u2080(\u03c0\u221at(1-cos\u03b1))]/(1-t\u00b2). Extract I(N,\u03b1) exactly via Cauchy's coefficient formula: I(N,\u03b1) = N! \u00b7 (d^N/dt^N G(t,\u03b1))|_{t=0}, computed using automatic differentiation with mpmath.diff.",
+        "what_to_optimize": "Computational efficiency and analytical elegance by reducing 2D integral to 1D",
+        "cautions": "Must justify term-by-term integration using uniform convergence; handle the removable singularities in the complex plane; verify the generating function radius of convergence; ensure automatic differentiation uses sufficient working precision (mp.dps \u2265 50) for large N",
+        "approach_type": "mpmath.diff automatic_differentiation",
+        "uses": 2,
+        "starting_score": 0.9999999999999993,
+        "ending_score": 0.9999999999999993,
+        "score_improvement": 0.0,
+        "outcome": "FAILED"
+      },
+      {
+        "idea": "Mellin transform approach converting double integral to exact product of Gamma functions",
+        "description": "Apply Mellin transform techniques to the zonal kernel structure. The key observation is that [1-(-1)^N cos(N\u03c0x)]/(1-x\u00b2) has a Mellin transform expressible in terms of Gamma functions. Transform both angular integrals, convert convolution to pointwise multiplication in Mellin space, then invert analytically. This yields I(N,\u03b1) as a finite sum of products of Gamma functions (exact closed form) with remainder bounds. Implement using mpmath.mellintransform for validation and derive the Gamma function product structure analytically. Handle singularities by analytic continuation of Gamma functions.",
+        "what_to_optimize": "Primary combined score via exact closed-form (no series summation)",
+        "cautions": "Must derive Gamma function relations analytically, not numerically invert. Use analytic continuation for pole handling. Verify against reference values at multiple (N,\u03b1) points.",
+        "approach_type": "mpmath.mellintransform",
+        "uses": 2,
+        "starting_score": 0.9999999999999993,
+        "ending_score": 0.9999999999999993,
+        "score_improvement": 0.0,
+        "outcome": "FAILED"
+      },
+      {
+        "idea": "Exact eigenfunction expansion using Sturm-Liouville theory for the spherical Laplacian",
+        "description": "Recognize the integral as an eigenvalue problem on S\u00b2. Write the zonal kernel as solution to Sturm-Liouville equation: -(d/dx)[(1-x\u00b2)df/dx] = \u03bbf, where x=cos(\u03b8). The eigenvalues are \u03bb_k = k(k+1) with eigenfunctions P_k(x). Expand the numerator function in this eigenbasis analytically using the three-term recurrence for Legendre polynomials: (k+1)P_{k+1} = (2k+1)xP_k - kP_{k-1}. This gives exact coefficients c_k via recurrence without integration. Then I(N,\u03b1) = 4\u03c0 \u03a3_k c_k\u00b2/(2k+1) P_k(cos \u03b1) converges exactly. Implement recurrence relation with high precision arithmetic.",
+        "what_to_optimize": "Analytical rigor score via rigorous Sturm-Liouville eigenvalue derivation",
+        "cautions": "Must prove orthogonality and completeness of eigenbasis. Derive recurrence initial conditions analytically from the function's parity and endpoint behavior. Use Kahan summation for numerical stability.",
+        "approach_type": "scipy.special.eval_legendre",
+        "uses": 2,
+        "starting_score": 0.9999999999999993,
+        "ending_score": 0.9999999999999993,
+        "score_improvement": 0.0,
+        "outcome": "FAILED"
+      },
+      {
+        "idea": "Exact Fourier series on the rotation group SO(3) using Wigner D-matrices",
+        "description": "Reformulate as convolution on SO(3) instead of S\u00b2. The zonal function f_N becomes a class function on SO(3) depending only on rotation angle. Expand in Wigner D-matrix basis D^l_{mn}(g) which are eigenfunctions of the Laplacian on SO(3). Use the Peter-Weyl theorem for exact expansion: f_N(g) = \u03a3_{l=0}^\u221e f^l D^l_{00}(g) where coefficients f^l are given by exact integral over rotation group. The double integral becomes pointwise product in Fourier space: I(N,\u03b1) = \u03a3_{l=0}^\u221e (f^l)\u00b2 \u03c7_l(cos \u03b1) where \u03c7_l are characters (exact polynomials). Compute f^l exactly using the Wigner small-d matrix formula in closed form.",
+        "what_to_optimize": "Analytical depth and mathematical rigor via group-theoretic representation",
+        "cautions": "Must correctly map S\u00b2 convolution to SO(3) convolution. Derive Wigner D-matrix coefficients analytically using representation theory of SU(2). Handle the double cover (2:1 map SO(3)\u2192SU(2)) carefully for integer N.",
+        "approach_type": "scipy.special.sph_harm",
+        "uses": 2,
+        "starting_score": 0.9999999999999993,
+        "ending_score": 0.9999999999999993,
+        "score_improvement": 0.0,
+        "outcome": "FAILED"
+      },
+      {
+        "idea": "Mellin transform with complex analysis for exact kernel diagonalization",
+        "description": "Apply Mellin transform techniques to the integral kernel K(N,x) = [1-(-1)^N cos(N\u03c0x)]/(1-x\u00b2). The Mellin transform converts multiplicative convolutions into algebraic products in the complex plane, potentially yielding simpler coefficient expressions than Legendre expansions. Compute Mellin transform M_N(s) = \u222b_0^\u221e x^(s-1) K_N(x/(1+x)) dx (after variable transformation), then use Mellin convolution theorem to diagonalize the spherical integral. The inverse Mellin transform with contour integration along Re(s)=1/2 can give exact expressions for I(N,\u03b1) as sum of residue contributions from poles. Use mpmath.mellintransform or implement directly via complex contour integration with mpmath.quad. This approach is fundamentally different from Legendre-Gegenbauer expansion as it works in Mellin space rather than orthogonal polynomial space.",
+        "what_to_optimize": "Numerical accuracy and analytical elegance - Mellin transforms often yield simpler closed-form expressions than basis expansions",
+        "cautions": "Contour integration must be precise - use high precision (mp.dps \u2265 80) and carefully handle branch cuts. Ensure contour passes through all relevant poles. Verify against numerical benchmarks for small N first.",
+        "approach_type": "mpmath.mpf complex_contour_integration",
+        "uses": 2,
+        "starting_score": 0.9999999999999993,
+        "ending_score": 0.9999999999999993,
+        "score_improvement": 0.0,
+        "outcome": "FAILED"
+      },
+      {
+        "idea": "Direct spherical harmonic coupling via Clebsch-Gordan coefficients",
+        "description": "Expand the zonal functions directly in spherical harmonics Y_lm instead of Legendre polynomials. The integral becomes: I(N,\u03b1) = \u03a3_{l\u2081,l\u2082,l,m\u2081,m\u2082,m} c_{l\u2081m\u2081} c_{l\u2082m\u2082} \u222b d\u03a9 Y_{l\u2081m\u2081}(\u03b8,\u03c6)Y_{l\u2082m\u2082}(\u03b8',\u03c6') Y_{lm}(\u03a9) where (\u03b8',\u03c6') is rotated by \u03b1. Use Gaunt integral formula (integral of triple spherical harmonics) with scipy.special.sph_harm and precomputed Clebsch-Gordan coefficients. The Gaunt integral gives exact closed-form using Wigner 3-j symbols, available in scipy.special as special combinations of factorial ratios. This avoids the basis transformation bottleneck - coefficients are computed directly via Gaunt's analytical formula involving factorial ratios, no tail-sum instability. The 3-j symbols guarantee orthogonality and exact computation.",
+        "what_to_optimize": "Numerical stability and exact coefficient computation - Gaunt formula eliminates catastrophic cancellation",
+        "cautions": "Need to compute Clebsch-Gordan or 3j symbols efficiently - can use scipy.special.comb with factorials. Sum only over non-zero coupling terms (l\u2081+l\u2082+l even). May need to truncate carefully at high l.",
+        "approach_type": "scipy.special.sph_harm scipy.special.factorial",
+        "uses": 2,
+        "starting_score": 0.9999999999999993,
+        "ending_score": 0.9999999999999993,
+        "score_improvement": 0.0,
+        "outcome": "FAILED"
+      },
+      {
+        "idea": "Generating function with hypergeometric series summation",
+        "description": "Construct the generating function G_N(t) = \u03a3_{N=0}^\u221e I(N,\u03b1) t^N/N! and derive it in closed form. Starting from the integral representation, interchange summation and integration (justified by uniform convergence) to get G_N(t) expressed as double integral of exp(t cos\u03b8 cos\u03b8') with the singular denominator. This kernel admits closed-form evaluation using 2F1 hypergeometric functions: \u222b d\u03a9 exp(t cos\u03b8 cos\u03b8')/(1-cos\u00b2\u03b8)(1-cos\u00b2\u03b8') = (4\u03c0)\u00b2 3F2 hypergeometric series with argument t\u00b2. Use scipy.special.hyp3f2 to evaluate the generating function, then recover I(N,\u03b1) via Taylor coefficient extraction using scipy.special.factorial and series differentiation: I(N,\u03b1) = N! [t^N] G_N(t). The hypergeometric representation provides uniform convergence and handles singularities analytically through the 3F2 continuation formula.",
+        "what_to_optimize": "Mathematical elegance and convergence properties - hypergeometric functions have well-understood analytic structure",
+        "cautions": "Need high precision for coefficient extraction at large N - use mpmath.hyper for arbitrary precision. Ensure 3F2 parameters are correctly derived from the integral kernel. Verify convergence radius and analytic continuation.",
+        "approach_type": "mpmath.hyper scipy.special.hyp3f2",
+        "uses": 2,
+        "starting_score": 0.9999999999999993,
+        "ending_score": 0.9999999999999993,
+        "score_improvement": 0.0,
+        "outcome": "FAILED"
+      }
+    ],
+    "best_score_at_paradigm_gen": 0.9999999999999993,
+    "best_score_during_paradigm": 0.9999999999999993
+  }
+}

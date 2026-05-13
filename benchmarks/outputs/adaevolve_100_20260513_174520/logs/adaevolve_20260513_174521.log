@@ -1,0 +1,151 @@
+2026-05-13 17:45:21,955 - skydiscover.search.utils.logging_utils - INFO - Logging to /Users/issacguo/Desktop/spherical_self_convolution/benchmarks/outputs/adaevolve_100_20260513_174520/logs/adaevolve_20260513_174521.log
+2026-05-13 17:45:21,956 - skydiscover.search.adaevolve.database - INFO - AdaEvolveDatabase initialized: num_islands=6, decay=0.9, intensity=[0.1, 0.7], migration=True (interval=50), unified_archive=True, adaptive_search=True, ucb_selection=True, dynamic_islands=True, paradigm_breakthrough=True, multiobjective=False
+2026-05-13 17:45:21,956 - skydiscover.runner - INFO - Runner ready: search=adaevolve, program=/Users/issacguo/Desktop/spherical_self_convolution/benchmarks/analytical_gemini/initial_program.py
+2026-05-13 17:45:22,099 - skydiscover.llm - INFO - OpenAI LLM: claude-opus-4-7
+2026-05-13 17:45:22,347 - skydiscover.evaluation.evaluator - INFO - Initialized evaluator with /Users/issacguo/Desktop/spherical_self_convolution/benchmarks/analytical_gemini/evaluator.py
+2026-05-13 17:45:22,347 - skydiscover.search.default_discovery_controller - INFO - DiscoveryController initialized: num_context_programs=4
+2026-05-13 17:45:22,400 - skydiscover.search.adaevolve.controller - INFO - Paradigm LLM: using guide_models [claude-opus-4-7]
+2026-05-13 17:45:22,401 - skydiscover.search.adaevolve.controller - INFO - AdaEvolveController initialized (language=python, paradigm_breakthrough=True)
+2026-05-13 17:45:22,401 - skydiscover.runner - INFO - Adding initial program to database
+2026-05-13 17:45:27,684 - openai._base_client - INFO - Retrying request to /chat/completions in 0.420057 seconds
+2026-05-13 17:45:33,116 - openai._base_client - INFO - Retrying request to /chat/completions in 0.800222 seconds
+2026-05-13 17:45:49,005 - openai._base_client - INFO - Retrying request to /chat/completions in 0.442431 seconds
+2026-05-13 17:45:54,456 - openai._base_client - INFO - Retrying request to /chat/completions in 0.924207 seconds
+2026-05-13 17:46:20,803 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 17:51:54,786 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 17:51:54,792 - skydiscover.evaluation.evaluator - INFO - Evaluated program 9aa24a99-43d8-4fae-8c4a-511a459cb2b4 in 392.39s: combined_score=0.1055, accuracy_score=0.1507, analytical_score=0.0000
+2026-05-13 17:51:54,801 - skydiscover.extras.monitor.server - INFO - Monitor server started → http://localhost:8765/
+2026-05-13 17:51:54,801 - skydiscover.runner - INFO - Live monitor: http://localhost:8765/
+2026-05-13 17:51:54,801 - skydiscover.runner - INFO - Human feedback is disabled
+2026-05-13 17:51:54,802 - skydiscover.extras.monitor.server - INFO - AI summary configured: model=gpt-5-mini, top_k=3, interval=manual, api_key=set
+2026-05-13 17:51:54,802 - skydiscover.runner - INFO - Pushed 1 existing program(s) to monitor
+2026-05-13 17:51:54,802 - skydiscover.search.base_database - INFO - Database has 1 programs, best program score is combined_score=0.1055, accuracy_score=0.1507, analytical_score=0.0000
+2026-05-13 17:51:54,802 - skydiscover.search.adaevolve.controller - INFO - AdaEvolve: Running 100 iterations across 6 islands
+2026-05-13 17:51:54,802 - skydiscover.search.adaevolve.controller - INFO - AdaEvolve iteration stats will be logged to: /Users/issacguo/Desktop/spherical_self_convolution/benchmarks/outputs/adaevolve_100_20260513_174520/adaevolve_iteration_stats_20260513_175154.jsonl
+2026-05-13 17:51:54,802 - skydiscover.search.adaevolve.controller - INFO - Seeded island 1
+2026-05-13 17:51:54,802 - skydiscover.search.adaevolve.controller - INFO - Seeded island 2
+2026-05-13 17:51:54,803 - skydiscover.search.adaevolve.controller - INFO - Seeded island 3
+2026-05-13 17:51:54,803 - skydiscover.search.adaevolve.controller - INFO - Seeded island 4
+2026-05-13 17:51:54,803 - skydiscover.search.adaevolve.controller - INFO - Seeded island 5
+2026-05-13 17:53:10,989 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 17:53:15,331 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 17:53:22,402 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 17:53:22,406 - skydiscover.evaluation.evaluator - INFO - Evaluated program bad984c7-4928-46b6-817c-a1af7ab86a2b in 11.41s: combined_score=0.0924, accuracy_score=0.1320, analytical_score=0.0000
+2026-05-13 17:53:22,407 - skydiscover.search.adaevolve.controller - INFO - Iteration 1: Program bad984c7 (parent: 9aa24a99) completed in 87.60s (llm: 76.19s, eval: 11.41s)
+2026-05-13 17:53:22,408 - skydiscover.search.adaevolve.controller - INFO - Metrics: combined_score=0.0924, accuracy_score=0.1320, analytical_score=0.0000
+2026-05-13 17:53:39,525 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 17:53:43,957 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 17:59:41,451 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 17:59:41,456 - skydiscover.evaluation.evaluator - INFO - Evaluated program a9501f5a-4e44-4d39-8f11-03255eb79c28 in 361.93s: combined_score=0.0548, accuracy_score=0.0783, analytical_score=0.0000
+2026-05-13 17:59:41,457 - skydiscover.search.adaevolve.controller - INFO - Iteration 2: Program a9501f5a (parent: b4425edf) completed in 379.05s (llm: 17.12s, eval: 361.93s)
+2026-05-13 17:59:41,458 - skydiscover.search.adaevolve.controller - INFO - Metrics: combined_score=0.0548, accuracy_score=0.0783, analytical_score=0.0000
+2026-05-13 17:59:54,966 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 18:00:10,480 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 18:05:11,360 - openai._base_client - INFO - Retrying request to /chat/completions in 0.392753 seconds
+2026-05-13 18:07:26,385 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 18:07:26,389 - skydiscover.evaluation.evaluator - INFO - Evaluated program 86cfbb51-a82e-423f-a219-afff72fb51bd in 451.42s: combined_score=0.1153, accuracy_score=0.0790, analytical_score=0.2000
+2026-05-13 18:07:26,391 - skydiscover.search.adaevolve.controller - INFO - Iteration 3: Program 86cfbb51 (parent: cae37ec4) completed in 464.93s (llm: 13.51s, eval: 451.42s)
+2026-05-13 18:07:26,391 - skydiscover.search.adaevolve.controller - INFO - Metrics: combined_score=0.1153, accuracy_score=0.0790, analytical_score=0.2000
+2026-05-13 18:07:26,391 - skydiscover.search.adaevolve.controller - INFO - New best solution found at iteration 3
+2026-05-13 18:10:22,620 - openai._base_client - INFO - Retrying request to /chat/completions in 0.480414 seconds
+2026-05-13 18:12:41,275 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 18:12:58,275 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 18:17:59,143 - openai._base_client - INFO - Retrying request to /chat/completions in 0.416144 seconds
+2026-05-13 18:19:03,746 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 18:19:03,750 - skydiscover.evaluation.evaluator - INFO - Evaluated program 02d88c37-2982-4542-9b8b-55801fee8b48 in 382.27s: combined_score=0.0538, accuracy_score=0.0768, analytical_score=0.0000
+2026-05-13 18:19:03,752 - skydiscover.search.adaevolve.controller - INFO - Iteration 4: Program 02d88c37 (parent: 6e7d1a80) completed in 697.36s (llm: 315.09s, eval: 382.27s)
+2026-05-13 18:19:03,752 - skydiscover.search.adaevolve.controller - INFO - Metrics: combined_score=0.0538, accuracy_score=0.0768, analytical_score=0.0000
+2026-05-13 18:19:18,968 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 18:19:26,172 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 18:20:49,734 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 18:20:49,739 - skydiscover.evaluation.evaluator - INFO - Evaluated program 59292865-2f9d-4399-b8cb-225bc9631022 in 90.76s: combined_score=0.0095, accuracy_score=0.0135, analytical_score=0.0000
+2026-05-13 18:20:49,740 - skydiscover.search.adaevolve.controller - INFO - Iteration 5: Program 59292865 (parent: 6e7d1a80) completed in 105.98s (llm: 15.22s, eval: 90.76s)
+2026-05-13 18:20:49,740 - skydiscover.search.adaevolve.controller - INFO - Metrics: combined_score=0.0095, accuracy_score=0.0135, analytical_score=0.0000
+2026-05-13 18:20:54,752 - openai._base_client - INFO - Retrying request to /chat/completions in 0.449072 seconds
+2026-05-13 18:21:00,211 - openai._base_client - INFO - Retrying request to /chat/completions in 0.890928 seconds
+2026-05-13 18:29:43,052 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 18:30:07,935 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 18:32:23,927 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 18:32:23,932 - skydiscover.evaluation.evaluator - INFO - Evaluated program a36cdd79-8e0b-4a10-9ab0-887690acb820 in 160.88s: combined_score=0.0964, accuracy_score=0.0949, analytical_score=0.1000
+2026-05-13 18:32:23,934 - skydiscover.search.adaevolve.controller - INFO - Iteration 6: Program a36cdd79 (parent: 9aa24a99) completed in 694.19s (llm: 533.31s, eval: 160.88s)
+2026-05-13 18:32:23,934 - skydiscover.search.adaevolve.controller - INFO - Metrics: combined_score=0.0964, accuracy_score=0.0949, analytical_score=0.1000
+2026-05-13 18:35:09,873 - openai._base_client - INFO - Retrying request to /chat/completions in 0.427738 seconds
+2026-05-13 18:37:52,993 - openai._base_client - INFO - Retrying request to /chat/completions in 0.867095 seconds
+2026-05-13 18:40:55,675 - openai._base_client - INFO - Retrying request to /chat/completions in 1.922344 seconds
+2026-05-13 18:41:00,852 - skydiscover.llm - WARNING - Error attempt 1/4: Connection error., retrying...
+2026-05-13 18:43:57,177 - openai._base_client - INFO - Retrying request to /chat/completions in 0.395708 seconds
+2026-05-13 18:47:00,178 - openai._base_client - INFO - Retrying request to /chat/completions in 0.921644 seconds
+2026-05-13 18:50:01,491 - openai._base_client - INFO - Retrying request to /chat/completions in 1.763988 seconds
+2026-05-13 18:51:05,871 - skydiscover.llm - WARNING - Timeout attempt 2/4, retrying...
+2026-05-13 18:53:03,565 - openai._base_client - INFO - Retrying request to /chat/completions in 0.418155 seconds
+2026-05-13 18:55:26,446 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 18:55:35,446 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 18:59:31,648 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 18:59:31,660 - skydiscover.evaluation.evaluator - INFO - Evaluated program 4c9fe9e4-9d7c-485f-8178-206de2fcb64e in 244.71s: combined_score=0.0535, accuracy_score=0.0764, analytical_score=0.0000
+2026-05-13 18:59:31,662 - skydiscover.search.adaevolve.controller - INFO - Iteration 7: Program 4c9fe9e4 (parent: 2b641ef6) completed in 1627.72s (llm: 1383.01s, eval: 244.71s)
+2026-05-13 18:59:31,662 - skydiscover.search.adaevolve.controller - INFO - Metrics: combined_score=0.0535, accuracy_score=0.0764, analytical_score=0.0000
+2026-05-13 19:02:10,290 - openai._base_client - INFO - Retrying request to /chat/completions in 0.406572 seconds
+2026-05-13 19:05:12,054 - openai._base_client - INFO - Retrying request to /chat/completions in 0.889270 seconds
+2026-05-13 19:08:15,289 - openai._base_client - INFO - Retrying request to /chat/completions in 1.631835 seconds
+2026-05-13 19:09:31,676 - skydiscover.llm - WARNING - Timeout attempt 1/4, retrying...
+2026-05-13 19:11:17,323 - openai._base_client - INFO - Retrying request to /chat/completions in 0.409095 seconds
+2026-05-13 19:14:19,926 - openai._base_client - INFO - Retrying request to /chat/completions in 0.976608 seconds
+2026-05-13 19:17:21,364 - openai._base_client - INFO - Retrying request to /chat/completions in 1.774099 seconds
+2026-05-13 19:19:36,692 - skydiscover.llm - WARNING - Timeout attempt 2/4, retrying...
+2026-05-13 19:21:55,493 - openai._base_client - INFO - Retrying request to /chat/completions in 0.443337 seconds
+2026-05-13 19:24:57,356 - openai._base_client - INFO - Retrying request to /chat/completions in 0.860078 seconds
+2026-05-13 19:27:58,810 - openai._base_client - INFO - Retrying request to /chat/completions in 1.978906 seconds
+2026-05-13 19:29:41,594 - skydiscover.llm - WARNING - Timeout attempt 3/4, retrying...
+2026-05-13 19:32:32,729 - openai._base_client - INFO - Retrying request to /chat/completions in 0.426409 seconds
+2026-05-13 19:34:51,278 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 19:35:09,197 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 19:35:55,085 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 19:35:55,091 - skydiscover.evaluation.evaluator - INFO - Evaluated program 2a5ea6bf-a5ba-445c-8f06-de191171ff63 in 63.30s: combined_score=0.0893, accuracy_score=0.1275, analytical_score=0.0000
+2026-05-13 19:35:55,093 - skydiscover.search.adaevolve.controller - INFO - Iteration 8: Program 2a5ea6bf (parent: 4c9fe9e4) completed in 2183.43s (llm: 2120.13s, eval: 63.30s)
+2026-05-13 19:35:55,093 - skydiscover.search.adaevolve.controller - INFO - Metrics: combined_score=0.0893, accuracy_score=0.1275, analytical_score=0.0000
+2026-05-13 19:38:36,777 - openai._base_client - INFO - Retrying request to /chat/completions in 0.484772 seconds
+2026-05-13 19:38:41,277 - openai._base_client - INFO - Retrying request to /chat/completions in 0.862410 seconds
+2026-05-13 19:41:09,965 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 19:41:20,943 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 19:43:32,996 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 19:43:33,004 - skydiscover.evaluation.evaluator - INFO - Evaluated program ff1f2645-7f1b-41cc-8e61-adc8f4b16ecc in 142.03s: combined_score=0.1453, accuracy_score=0.0790, analytical_score=0.3000
+2026-05-13 19:43:33,010 - skydiscover.search.adaevolve.controller - INFO - Iteration 9: Program ff1f2645 (parent: b4425edf) completed in 457.91s (llm: 315.88s, eval: 142.03s)
+2026-05-13 19:43:33,010 - skydiscover.search.adaevolve.controller - INFO - Metrics: combined_score=0.1453, accuracy_score=0.0790, analytical_score=0.3000
+2026-05-13 19:43:33,010 - skydiscover.search.adaevolve.controller - INFO - New best solution found at iteration 9
+2026-05-13 19:46:13,148 - openai._base_client - INFO - Retrying request to /chat/completions in 0.398298 seconds
+2026-05-13 19:49:20,566 - openai._base_client - INFO - Retrying request to /chat/completions in 0.923088 seconds
+2026-05-13 19:52:28,212 - openai._base_client - INFO - Retrying request to /chat/completions in 1.631133 seconds
+2026-05-13 19:53:33,017 - skydiscover.llm - WARNING - Timeout attempt 1/4, retrying...
+2026-05-13 19:55:29,894 - openai._base_client - INFO - Retrying request to /chat/completions in 0.452663 seconds
+2026-05-13 19:58:32,816 - openai._base_client - INFO - Retrying request to /chat/completions in 0.834970 seconds
+2026-05-13 20:01:36,228 - openai._base_client - INFO - Retrying request to /chat/completions in 1.576085 seconds
+2026-05-13 20:03:32,990 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 20:03:54,432 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 20:10:44,538 - openai._base_client - INFO - Retrying request to /chat/completions in 0.422586 seconds
+2026-05-13 20:12:38,167 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 20:12:38,181 - skydiscover.evaluation.evaluator - INFO - Evaluated program 51085efa-4ac5-4f15-9540-767ff85faaec in 545.18s: combined_score=0.0743, accuracy_score=0.1062, analytical_score=0.0000
+2026-05-13 20:12:38,184 - skydiscover.search.adaevolve.controller - INFO - Iteration 10: Program 51085efa (parent: cae37ec4) completed in 1745.17s (llm: 1199.99s, eval: 545.18s)
+2026-05-13 20:12:38,184 - skydiscover.search.adaevolve.controller - INFO - Metrics: combined_score=0.0743, accuracy_score=0.1062, analytical_score=0.0000
+2026-05-13 20:12:38,184 - skydiscover.search.adaevolve.controller - INFO - Checkpoint interval reached at iteration 10
+2026-05-13 20:12:38,184 - skydiscover.search.base_database - INFO - Database has 16 programs, best program score is combined_score=0.1453, accuracy_score=0.0790, analytical_score=0.3000
+2026-05-13 20:12:38,204 - skydiscover.search.utils.checkpoint_manager - INFO - [CHECKPOINT] Saved database with 16 programs to /Users/issacguo/Desktop/spherical_self_convolution/benchmarks/outputs/adaevolve_100_20260513_174520/checkpoints/checkpoint_10
+2026-05-13 20:12:38,205 - skydiscover.search.adaevolve.database - INFO - Saved AdaEvolve state to /Users/issacguo/Desktop/spherical_self_convolution/benchmarks/outputs/adaevolve_100_20260513_174520/checkpoints/checkpoint_10
+2026-05-13 20:12:38,206 - skydiscover.runner - INFO - Checkpoint 10: best=combined_score=0.1453, accuracy_score=0.0790, analytical_score=0.3000
+2026-05-13 20:12:38,206 - skydiscover.runner - INFO - Checkpoint saved to /Users/issacguo/Desktop/spherical_self_convolution/benchmarks/outputs/adaevolve_100_20260513_174520/checkpoints/checkpoint_10
+2026-05-13 20:15:17,093 - openai._base_client - INFO - Retrying request to /chat/completions in 0.454502 seconds
+2026-05-13 20:19:50,852 - openai._base_client - INFO - Retrying request to /chat/completions in 0.873871 seconds
+2026-05-13 20:22:38,208 - skydiscover.llm - WARNING - Timeout attempt 1/4, retrying...
+2026-05-13 20:22:53,985 - openai._base_client - INFO - Retrying request to /chat/completions in 1.890382 seconds
+2026-05-13 20:24:24,754 - openai._base_client - INFO - Retrying request to /chat/completions in 0.433186 seconds
+2026-05-13 20:27:28,224 - openai._base_client - INFO - Retrying request to /chat/completions in 0.763707 seconds
+2026-05-13 20:30:29,675 - openai._base_client - INFO - Retrying request to /chat/completions in 1.632168 seconds
+2026-05-13 20:32:43,214 - skydiscover.llm - WARNING - Timeout attempt 2/4, retrying...
+2026-05-13 20:33:33,992 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 20:34:07,717 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 20:36:35,628 - openai._base_client - INFO - Retrying request to /chat/completions in 0.381204 seconds
+2026-05-13 20:36:44,173 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 20:36:44,183 - skydiscover.evaluation.evaluator - INFO - Evaluated program 8dfefdf6-0bdd-4902-9315-895e54f9c55c in 189.47s: combined_score=0.1230, accuracy_score=0.0900, analytical_score=0.2000
+2026-05-13 20:36:44,186 - skydiscover.search.adaevolve.controller - INFO - Iteration 11: Program 8dfefdf6 (parent: b4425edf) completed in 1445.98s (llm: 1256.50s, eval: 189.47s)
+2026-05-13 20:36:44,186 - skydiscover.search.adaevolve.controller - INFO - Metrics: combined_score=0.1230, accuracy_score=0.0900, analytical_score=0.2000
+2026-05-13 20:37:50,107 - skydiscover.runner - INFO - Signal 15 received, shutting down...
+2026-05-13 20:37:50,109 - skydiscover.search.default_discovery_controller - INFO - Graceful shutdown requested...

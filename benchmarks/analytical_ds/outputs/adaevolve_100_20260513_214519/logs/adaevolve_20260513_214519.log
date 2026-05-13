@@ -1,0 +1,35 @@
+2026-05-13 21:45:19,731 - skydiscover.search.utils.logging_utils - INFO - Logging to /Users/issacguo/Desktop/spherical_self_convolution/benchmarks/analytical_ds/outputs/adaevolve_100_20260513_214519/logs/adaevolve_20260513_214519.log
+2026-05-13 21:45:19,732 - skydiscover.search.adaevolve.database - INFO - AdaEvolveDatabase initialized: num_islands=6, decay=0.9, intensity=[0.1, 0.7], migration=True (interval=50), unified_archive=True, adaptive_search=True, ucb_selection=True, dynamic_islands=True, paradigm_breakthrough=True, multiobjective=False
+2026-05-13 21:45:19,732 - skydiscover.runner - INFO - Runner ready: search=adaevolve, program=/Users/issacguo/Desktop/spherical_self_convolution/benchmarks/analytical_ds/initial_program.py
+2026-05-13 21:45:19,809 - skydiscover.llm - INFO - OpenAI LLM: deepseek-v4-pro
+2026-05-13 21:45:19,978 - skydiscover.evaluation.evaluator - INFO - Initialized evaluator with /Users/issacguo/Desktop/spherical_self_convolution/benchmarks/analytical_ds/evaluator.py
+2026-05-13 21:45:19,979 - skydiscover.search.default_discovery_controller - INFO - DiscoveryController initialized: num_context_programs=4
+2026-05-13 21:45:20,031 - skydiscover.search.adaevolve.controller - INFO - Paradigm LLM: using guide_models [deepseek-v4-pro]
+2026-05-13 21:45:20,031 - skydiscover.search.adaevolve.controller - INFO - AdaEvolveController initialized (language=python, paradigm_breakthrough=True)
+2026-05-13 21:45:20,031 - skydiscover.runner - INFO - Adding initial program to database
+2026-05-13 21:45:29,116 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 21:51:37,678 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 21:51:37,691 - skydiscover.evaluation.evaluator - INFO - Evaluated program e2065c0a-8913-4404-81b9-17b2b97a671c in 377.66s: combined_score=0.1705, accuracy_score=0.0721, analytical_score=0.4000, small_N_accuracy_score=0.2369, large_N_accuracy_score=0.0000
+2026-05-13 21:51:37,710 - skydiscover.extras.monitor.server - INFO - Monitor server started → http://localhost:8765/
+2026-05-13 21:51:37,710 - skydiscover.runner - INFO - Live monitor: http://localhost:8765/
+2026-05-13 21:51:37,710 - skydiscover.runner - INFO - Human feedback is disabled
+2026-05-13 21:51:37,710 - skydiscover.extras.monitor.server - INFO - AI summary configured: model=gpt-5-mini, top_k=3, interval=manual, api_key=set
+2026-05-13 21:51:37,710 - skydiscover.runner - INFO - Pushed 1 existing program(s) to monitor
+2026-05-13 21:51:37,711 - skydiscover.search.base_database - INFO - Database has 1 programs, best program score is combined_score=0.1705, accuracy_score=0.0721, analytical_score=0.4000, small_N_accuracy_score=0.2369, large_N_accuracy_score=0.0000
+2026-05-13 21:51:37,711 - skydiscover.search.adaevolve.controller - INFO - AdaEvolve: Running 100 iterations across 6 islands
+2026-05-13 21:51:37,711 - skydiscover.search.adaevolve.controller - INFO - AdaEvolve iteration stats will be logged to: /Users/issacguo/Desktop/spherical_self_convolution/benchmarks/analytical_ds/outputs/adaevolve_100_20260513_214519/adaevolve_iteration_stats_20260513_215137.jsonl
+2026-05-13 21:51:37,711 - skydiscover.search.adaevolve.controller - INFO - Seeded island 1
+2026-05-13 21:51:37,712 - skydiscover.search.adaevolve.controller - INFO - Seeded island 2
+2026-05-13 21:51:37,712 - skydiscover.search.adaevolve.controller - INFO - Seeded island 3
+2026-05-13 21:51:37,712 - skydiscover.search.adaevolve.controller - INFO - Seeded island 4
+2026-05-13 21:51:37,712 - skydiscover.search.adaevolve.controller - INFO - Seeded island 5
+2026-05-13 21:54:31,916 - openai._base_client - INFO - Retrying request to /chat/completions in 0.498311 seconds
+2026-05-13 21:57:35,539 - openai._base_client - INFO - Retrying request to /chat/completions in 0.854022 seconds
+2026-05-13 22:00:37,264 - openai._base_client - INFO - Retrying request to /chat/completions in 1.518658 seconds
+2026-05-13 22:01:37,734 - skydiscover.llm - WARNING - Timeout attempt 1/4, retrying...
+2026-05-13 22:03:42,018 - openai._base_client - INFO - Retrying request to /chat/completions in 0.378071 seconds
+2026-05-13 22:06:46,278 - openai._base_client - INFO - Retrying request to /chat/completions in 0.962998 seconds
+2026-05-13 22:09:49,588 - openai._base_client - INFO - Retrying request to /chat/completions in 1.585237 seconds
+2026-05-13 22:11:42,771 - skydiscover.llm - WARNING - Timeout attempt 2/4, retrying...
+2026-05-13 22:14:24,458 - openai._base_client - INFO - Retrying request to /chat/completions in 0.481438 seconds
+2026-05-13 22:17:27,542 - openai._base_client - INFO - Retrying request to /chat/completions in 0.756214 seconds

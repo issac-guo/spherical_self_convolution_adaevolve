@@ -1,0 +1,396 @@
+{
+  "num_islands": 6,
+  "current_island": 0,
+  "iteration_count": 19,
+  "global_best_score": 0.41486758517500794,
+  "decay": 0.9,
+  "intensity_min": 0.1,
+  "intensity_max": 0.7,
+  "migration_interval": 50,
+  "diversity_strategy_type": "metric",
+  "use_unified_archive": true,
+  "use_adaptive_search": true,
+  "use_ucb_selection": true,
+  "fixed_intensity": 0.4,
+  "adapter": {
+    "states": [
+      {
+        "accumulated_signal": 0.17116381770282157,
+        "best_score": 0.329694185284852,
+        "improvement_count": 3,
+        "total_evaluations": 5,
+        "decay": 0.9,
+        "epsilon": 1e-08,
+        "intensity_min": 0.1,
+        "intensity_max": 0.7
+      },
+      {
+        "accumulated_signal": 0.18999999999999995,
+        "best_score": 0.3491315327630895,
+        "improvement_count": 1,
+        "total_evaluations": 3,
+        "decay": 0.9,
+        "epsilon": 1e-08,
+        "intensity_min": 0.1,
+        "intensity_max": 0.7
+      },
+      {
+        "accumulated_signal": 0.18999999999999995,
+        "best_score": 0.41486758517500794,
+        "improvement_count": 1,
+        "total_evaluations": 3,
+        "decay": 0.9,
+        "epsilon": 1e-08,
+        "intensity_min": 0.1,
+        "intensity_max": 0.7
+      },
+      {
+        "accumulated_signal": 0.17171467702772134,
+        "best_score": 0.38486758517500796,
+        "improvement_count": 2,
+        "total_evaluations": 4,
+        "decay": 0.9,
+        "epsilon": 1e-08,
+        "intensity_min": 0.1,
+        "intensity_max": 0.7
+      },
+      {
+        "accumulated_signal": 0.18999999999999995,
+        "best_score": 0.41486758517500794,
+        "improvement_count": 1,
+        "total_evaluations": 3,
+        "decay": 0.9,
+        "epsilon": 1e-08,
+        "intensity_min": 0.1,
+        "intensity_max": 0.7
+      },
+      {
+        "accumulated_signal": 0.18999999999999995,
+        "best_score": 0.35486758517500794,
+        "improvement_count": 1,
+        "total_evaluations": 3,
+        "decay": 0.9,
+        "epsilon": 1e-08,
+        "intensity_min": 0.1,
+        "intensity_max": 0.7
+      }
+    ],
+    "dimension_visits": [
+      5,
+      3,
+      3,
+      4,
+      3,
+      3
+    ],
+    "dimension_rewards": [
+      1.4637131203268539,
+      0.5617741659557355,
+      0.5833821249243965,
+      0.8750810049134118,
+      0.6820187093051191,
+      0.46623631608025534
+    ],
+    "decayed_visits": [
+      4.0951,
+      2.71,
+      2.71,
+      3.439,
+      2.71,
+      2.71
+    ],
+    "global_best_score": 0.41486758517500794,
+    "ucb_exploration": 1.41,
+    "min_visits": 3,
+    "decay": 0.9,
+    "epsilon": 1e-08
+  },
+  "island_config_names": [
+    "balanced",
+    "balanced",
+    "balanced",
+    "balanced",
+    "balanced",
+    "balanced"
+  ],
+  "islands": [
+    [
+      "35eedc27-e73f-4cca-9883-eb6426702792",
+      "29e324ea-03d4-4542-922f-9b8466209236",
+      "01b7b729-68ec-47a5-b8c9-06cbab8a6d58",
+      "a1551646-f901-476c-a944-94ff5e9ea0b1",
+      "36f71c89-5547-4459-bd1d-4fb24e05be8d"
+    ],
+    [
+      "d72ea35f-92ea-4c26-bed5-9d85b6a63c2f",
+      "4645df34-f044-4f99-86ab-63b41a0bede1",
+      "d46d5dd0-1901-4d77-bf88-c20eaeb7e7fc",
+      "de24c975-2aeb-47a6-b838-9e409a099f01"
+    ],
+    [
+      "8e6ad8a8-8c66-46f7-b0ef-348bc27dcebc",
+      "3ff24b0e-d461-4841-b4b3-23014ae918a4",
+      "38b21022-8920-4be9-b644-bb42f1b51832",
+      "20b26a68-f6b3-4360-a25e-7570d877aa52"
+    ],
+    [
+      "092f62f5-0e6e-4b62-99b0-fa88e69c3570",
+      "f5ccde37-761e-4b7d-8197-915c1e312ba7",
+      "1674c1f6-f55b-419f-9842-73252a9853ee",
+      "f3d8a756-1436-4be9-b160-37409026cc9d",
+      "5106449b-f33d-40bd-a550-0cabd16e0c3c"
+    ],
+    [
+      "c7f7ba20-04ca-4ac2-852a-5ca3aad975a2",
+      "e0383599-5525-4a26-ab2b-0095b4325bac",
+      "477e2631-59c7-4d71-a988-13de1ed4844e",
+      "b7b5089e-0a91-4342-af4a-85b56cd189f4"
+    ],
+    [
+      "f7dcab1a-2fbf-4a0b-806f-7211b17ad8b9",
+      "cf356965-fb15-4f23-836f-daa76e0de73a",
+      "74f43319-9b5f-4c2b-b24b-5a6df63640c2",
+      "1deb5eda-5923-45df-a655-5bfbb3cc063c"
+    ]
+  ],
+  "archive_genealogies": [
+    {
+      "parents": {
+        "35eedc27-e73f-4cca-9883-eb6426702792": [],
+        "29e324ea-03d4-4542-922f-9b8466209236": [
+          "35eedc27-e73f-4cca-9883-eb6426702792"
+        ],
+        "01b7b729-68ec-47a5-b8c9-06cbab8a6d58": [
+          "e0383599-5525-4a26-ab2b-0095b4325bac"
+        ],
+        "a1551646-f901-476c-a944-94ff5e9ea0b1": [
+          "e0383599-5525-4a26-ab2b-0095b4325bac"
+        ],
+        "36f71c89-5547-4459-bd1d-4fb24e05be8d": [
+          "e0383599-5525-4a26-ab2b-0095b4325bac"
+        ]
+      },
+      "children": {
+        "35eedc27-e73f-4cca-9883-eb6426702792": [
+          "29e324ea-03d4-4542-922f-9b8466209236"
+        ],
+        "e0383599-5525-4a26-ab2b-0095b4325bac": [
+          "01b7b729-68ec-47a5-b8c9-06cbab8a6d58",
+          "a1551646-f901-476c-a944-94ff5e9ea0b1",
+          "36f71c89-5547-4459-bd1d-4fb24e05be8d"
+        ]
+      }
+    },
+    {
+      "parents": {
+        "d72ea35f-92ea-4c26-bed5-9d85b6a63c2f": [],
+        "4645df34-f044-4f99-86ab-63b41a0bede1": [
+          "d72ea35f-92ea-4c26-bed5-9d85b6a63c2f"
+        ],
+        "d46d5dd0-1901-4d77-bf88-c20eaeb7e7fc": [
+          "d72ea35f-92ea-4c26-bed5-9d85b6a63c2f"
+        ],
+        "de24c975-2aeb-47a6-b838-9e409a099f01": [
+          "d46d5dd0-1901-4d77-bf88-c20eaeb7e7fc"
+        ]
+      },
+      "children": {
+        "d72ea35f-92ea-4c26-bed5-9d85b6a63c2f": [
+          "4645df34-f044-4f99-86ab-63b41a0bede1",
+          "d46d5dd0-1901-4d77-bf88-c20eaeb7e7fc"
+        ],
+        "d46d5dd0-1901-4d77-bf88-c20eaeb7e7fc": [
+          "de24c975-2aeb-47a6-b838-9e409a099f01"
+        ]
+      }
+    },
+    {
+      "parents": {
+        "8e6ad8a8-8c66-46f7-b0ef-348bc27dcebc": [],
+        "3ff24b0e-d461-4841-b4b3-23014ae918a4": [
+          "8e6ad8a8-8c66-46f7-b0ef-348bc27dcebc"
+        ],
+        "38b21022-8920-4be9-b644-bb42f1b51832": [
+          "8e6ad8a8-8c66-46f7-b0ef-348bc27dcebc"
+        ],
+        "20b26a68-f6b3-4360-a25e-7570d877aa52": [
+          "3ff24b0e-d461-4841-b4b3-23014ae918a4"
+        ]
+      },
+      "children": {
+        "8e6ad8a8-8c66-46f7-b0ef-348bc27dcebc": [
+          "3ff24b0e-d461-4841-b4b3-23014ae918a4",
+          "38b21022-8920-4be9-b644-bb42f1b51832"
+        ],
+        "3ff24b0e-d461-4841-b4b3-23014ae918a4": [
+          "20b26a68-f6b3-4360-a25e-7570d877aa52"
+        ]
+      }
+    },
+    {
+      "parents": {
+        "092f62f5-0e6e-4b62-99b0-fa88e69c3570": [],
+        "f5ccde37-761e-4b7d-8197-915c1e312ba7": [
+          "092f62f5-0e6e-4b62-99b0-fa88e69c3570"
+        ],
+        "1674c1f6-f55b-419f-9842-73252a9853ee": [
+          "f5ccde37-761e-4b7d-8197-915c1e312ba7"
+        ],
+        "f3d8a756-1436-4be9-b160-37409026cc9d": [
+          "f5ccde37-761e-4b7d-8197-915c1e312ba7"
+        ],
+        "5106449b-f33d-40bd-a550-0cabd16e0c3c": [
+          "e0383599-5525-4a26-ab2b-0095b4325bac"
+        ]
+      },
+      "children": {
+        "092f62f5-0e6e-4b62-99b0-fa88e69c3570": [
+          "f5ccde37-761e-4b7d-8197-915c1e312ba7"
+        ],
+        "f5ccde37-761e-4b7d-8197-915c1e312ba7": [
+          "1674c1f6-f55b-419f-9842-73252a9853ee",
+          "f3d8a756-1436-4be9-b160-37409026cc9d"
+        ],
+        "e0383599-5525-4a26-ab2b-0095b4325bac": [
+          "5106449b-f33d-40bd-a550-0cabd16e0c3c"
+        ]
+      }
+    },
+    {
+      "parents": {
+        "c7f7ba20-04ca-4ac2-852a-5ca3aad975a2": [],
+        "e0383599-5525-4a26-ab2b-0095b4325bac": [
+          "c7f7ba20-04ca-4ac2-852a-5ca3aad975a2"
+        ],
+        "477e2631-59c7-4d71-a988-13de1ed4844e": [
+          "e0383599-5525-4a26-ab2b-0095b4325bac"
+        ],
+        "b7b5089e-0a91-4342-af4a-85b56cd189f4": [
+          "c7f7ba20-04ca-4ac2-852a-5ca3aad975a2"
+        ]
+      },
+      "children": {
+        "c7f7ba20-04ca-4ac2-852a-5ca3aad975a2": [
+          "e0383599-5525-4a26-ab2b-0095b4325bac",
+          "b7b5089e-0a91-4342-af4a-85b56cd189f4"
+        ],
+        "e0383599-5525-4a26-ab2b-0095b4325bac": [
+          "477e2631-59c7-4d71-a988-13de1ed4844e"
+        ]
+      }
+    },
+    {
+      "parents": {
+        "f7dcab1a-2fbf-4a0b-806f-7211b17ad8b9": [],
+        "cf356965-fb15-4f23-836f-daa76e0de73a": [
+          "f7dcab1a-2fbf-4a0b-806f-7211b17ad8b9"
+        ],
+        "74f43319-9b5f-4c2b-b24b-5a6df63640c2": [
+          "e0383599-5525-4a26-ab2b-0095b4325bac"
+        ],
+        "1deb5eda-5923-45df-a655-5bfbb3cc063c": [
+          "e0383599-5525-4a26-ab2b-0095b4325bac"
+        ]
+      },
+      "children": {
+        "f7dcab1a-2fbf-4a0b-806f-7211b17ad8b9": [
+          "cf356965-fb15-4f23-836f-daa76e0de73a"
+        ],
+        "e0383599-5525-4a26-ab2b-0095b4325bac": [
+          "74f43319-9b5f-4c2b-b24b-5a6df63640c2",
+          "1deb5eda-5923-45df-a655-5bfbb3cc063c"
+        ]
+      }
+    }
+  ],
+  "use_dynamic_islands": true,
+  "max_islands": 6,
+  "last_spawn_iteration": -30,
+  "use_paradigm_breakthrough": true,
+  "paradigm_tracker": {
+    "window_size": 10,
+    "improvement_threshold": 0.12,
+    "max_paradigm_uses": 2,
+    "max_tried_paradigms": 10,
+    "num_paradigms_to_generate": 3,
+    "improvement_history": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "active_paradigms": [
+      {
+        "idea": "Complex analysis residue-based exact summation",
+        "description": "Reformulate the integral using complex variable substitution z = e^(i\u03b8), converting to a contour integral. The singularities at z = \u00b11 become poles in the complex plane. Use the residue theorem to extract exact contributions. Specifically: 1) substitute x = cos(\u03b8), dx = -sin(\u03b8)d\u03b8 to simplify the first factor; 2) express the second cosine term as Re[e^(iN\u03c0cos(\u03b3))] where \u03b3 depends on \u03c6 and \u03b1; 3) expand using Jacobi-Anger expansion: e^(iz cos(\u03b3)) = \u03a3 i^k J_k(z) P_k(cos(\u03b3)); 4) the \u03c6 integral becomes exact using orthogonality of associated Legendre functions; 5) the remaining \u03b8 integrals are evaluated using exact beta function identities. The final result is a finite sum over spherical Bessel functions j_k(N\u03c0) with explicit combinatorial coefficients.",
+        "what_to_optimize": "Analytical rigor (singularity handling) and numerical accuracy via exact closed-form summation",
+        "cautions": "Must carefully track all phase factors and branch cuts; J_k Bessel functions need high-precision computation for large k; verify the finite sum termination using properties of spherical harmonics orthogonality",
+        "approach_type": "scipy.special.spherical_jn + exact combinatorial summation"
+      },
+      {
+        "idea": "Fourier-Gegenbauer convolution with explicit recurrence",
+        "description": "Recognize the integral as a spherical convolution of the zonal function f_N(x) = [1-(-1)^N cos(N\u03c0x)]/(1-x\u00b2). Expand in Gegenbauer polynomials C^(\u03bb)_n(x) with \u03bb=1/2 (Legendre) and \u03bb=3/2: f_N(x) = \u03a3 a_n C^(3/2)_{2n}(x). Use the exact recurrence relation for a_n derived from: a_n = (2n+3/2)/(n+1) \u00d7 \u222b_0^\u03c0 f_N(cos \u03b8) sin\u00b2(2\u03b8) P_{2n}(cos \u03b8) d\u03b8. The key analytical step: the integral becomes exact using integration by parts and the identity \u222b P_m(x)P_n(x)(1-x\u00b2)dx = exact rational expression. The convolution integral I(N,\u03b1) = 4\u03c0 \u03a3 a_n\u00b2/(4n+1) P_{2n}(cos \u03b1). Compute a_n recursively using: a_0 from exact evaluation, a_{n+1} = [A_n a_n + B_n a_{n-1}] where A_n, B_n are explicit rational functions of n and N derived from the differential equation satisfied by f_N(x).",
+        "what_to_optimize": "Analytical rigor (exact recurrence, no truncation) and numerical stability (recurrence is numerically stable in forward direction)",
+        "cautions": "Must derive A_n, B_n coefficients exactly from the Sturm-Liouville form; implement careful error analysis for the recurrence; verify normalization against special cases (\u03b1=0, \u03b1=\u03c0)",
+        "approach_type": "scipy.special.eval_gegenbauer + exact recurrence relation"
+      },
+      {
+        "idea": "Spectral method using even-odd decomposition and generating functions",
+        "description": "Exploit the parity structure: for even N, (-1)^N = 1, so 1-cos(N\u03c0x) = 2sin\u00b2(N\u03c0x/2); for odd N, use complementary identities. Decompose f_N(x) = g_N\u00b2(x)/(1-x\u00b2) where g_N(x) = \u221a(1\u00b1cos(N\u03c0x)) (sign depends on parity). Use the generating function for Legendre polynomials: \u03a3_{n=0}^\u221e P_n(x) t^n = 1/\u221a(1-2xt+t\u00b2). Compute the moments M_k = \u222b_{-1}^1 g_N\u00b2(x) x^k dx exactly using substitution and known integrals: \u222b cos^m(N\u03c0x)/(1-x\u00b2) dx expressed as finite sums of sine/cosine integrals evaluated analytically. Then reconstruct I(N,\u03b1) from moments using the inverse Mellin transform: I(N,\u03b1) = 2\u03c0 \u03a3_{k,j} M_{2k} M_{2j} C_{k,j}(cos \u03b1) where C_{k,j} are explicit Clebsch-Gordan coefficients for the rotation group SO(3). For numerical stability, compute moments using arbitrary-precision arithmetic (mpmath) then reconstruct.",
+        "what_to_optimize": "Analytical depth (exact parity decomposition, moment-based reconstruction) and numerical accuracy (arbitrary precision moments)",
+        "cautions": "Must handle removable singularities at x=\u00b11 using limit formulas before integration; moment computation needs high precision for large N; Clebsch-Gordan coefficients require careful Wigner 3j symbol implementation",
+        "approach_type": "mpmath.mpf + scipy.special.clip + Wigner 3j symbols"
+      }
+    ],
+    "paradigm_usage_counts": {
+      "0": 1
+    },
+    "current_paradigm_index": 1,
+    "tried_paradigms": [
+      {
+        "idea": "Exact Gegenbauer polynomial series with analytically derived recurrence coefficients",
+        "description": "Expand the kernel in Gegenbauer polynomials C_n^(3/2)(x) which are orthogonal with weight (1-x^2)^(1/2), naturally canceling the singularity. Derive the exact recurrence relation for coefficients using the identity: d_{2k} = -(N\u03c0)^2/((2k-1)(2k)) * d_{2k-2} for k\u22652, with d_0 = 1-(-1)^N, d_2 = -(-1)^N(N\u03c0)^2/2. Transform the double series into a single sum using the Christoffel-Darboux formula. Implement using mpmath.mpf with 50+ decimal precision for all intermediate calculations. Use memoization for coefficient computation to avoid redundant calculations. The key insight: Gegenbauer polynomials diagonalize the angular integral exactly.",
+        "what_to_optimize": "Numerical accuracy (70% weight) through exact analytical derivation + analytical rigor (30% weight) from proper use of orthogonal polynomials",
+        "cautions": "Must derive the coefficient recurrence from first principles - cannot use numerical fitting. Need to handle the (1-cos\u00b2\u03b8) singularity analytically via the weight function orthogonality. Must verify convergence properties of the Gegenbauer series. Use high precision throughout.",
+        "approach_type": "mpmath.mpf with analytical Gegenbauer expansion",
+        "uses": 2,
+        "starting_score": 0.41486758517500794,
+        "ending_score": 0.41486758517500794,
+        "score_improvement": 0.0,
+        "outcome": "FAILED"
+      },
+      {
+        "idea": "Exact residue theorem evaluation on Riemann sphere",
+        "description": "Transform the integral to complex variables and evaluate using residue theorem. The integrand has removable singularities at e1=\u00b11 and e2=\u00b11 which can be handled by analytic continuation. Map the spherical coordinates to complex plane via stereographic projection. The integral becomes a contour integral where poles can be located exactly from the numerator zeros. Compute residues analytically using symbolic differentiation: Res(f,z0) = lim(z\u2192z0) (z-z0)f(z). The poles are at the zeros of the denominator functions. For integer N, the residue expressions simplify dramatically due to the factor (1-(-1)^N cos(N\u03c0x)). Implement using mpmath for arbitrary precision evaluation of the closed-form residue expressions.",
+        "what_to_optimize": "Mathematical rigor through exact complex analysis + numerical accuracy from closed-form residue summation",
+        "cautions": "Must carefully justify all contour deformations and pole contributions. Need to prove that the singularities at \u00b11 are removable by taking limits explicitly. The residue calculation must be done analytically, not numerically. Branch cuts must be handled correctly for the complex cosine functions.",
+        "approach_type": "Complex analysis with mpmath.residue or mpmath.integral",
+        "uses": 2,
+        "starting_score": 0.41486758517500794,
+        "ending_score": 0.41486758517500794,
+        "score_improvement": 0.0,
+        "outcome": "FAILED"
+      },
+      {
+        "idea": "Exact Mellin transform with convolution theorem",
+        "description": "Apply Mellin transform to convert the product structure into a convolution. The Mellin transform of 1/(1-x\u00b2) is \u0393(s)\u0393(1-s)/2. Use the convolution theorem: the Mellin transform of a product is the convolution of Mellin transforms. The integral becomes a Mellin-Barnes integral which can be evaluated by closing the contour and summing residues. The poles occur at specific locations determined by the Gamma functions. For integer N, the residue sum truncates to a finite series or simplifies to a hypergeometric function. Evaluate using Barnes' lemma and the duplication formula for Gamma functions. The result is an exact expression in terms of Gamma functions and hypergeometric \u2083F\u2082 or \u2084F\u2083 functions with closed-form parameters.",
+        "what_to_optimize": "Maximum analytical rigor (exact transform-based derivation) while maintaining numerical accuracy through special function evaluation",
+        "cautions": "Must verify all conditions for Mellin transform applicability. Need to prove convergence of the Mellin-Barnes integral. The contour closing argument must be justified by analyzing pole locations. The hypergeometric series must be shown to terminate or converge absolutely. Use mpmath.hyper for evaluation with appropriate precision.",
+        "approach_type": "Special functions with mpmath.hyper and mpmath.gamma",
+        "uses": 2,
+        "starting_score": 0.41486758517500794,
+        "ending_score": 0.41486758517500794,
+        "score_improvement": 0.0,
+        "outcome": "FAILED"
+      }
+    ],
+    "best_score_at_paradigm_gen": 0.41486758517500794,
+    "best_score_during_paradigm": 0.41486758517500794
+  }
+}

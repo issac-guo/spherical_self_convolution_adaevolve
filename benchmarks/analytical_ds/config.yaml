@@ -1,0 +1,171 @@
+# ============================================================================
+# 球面自卷积积分 AdaEvolve 配置
+# ============================================================================
+# 已适配 skydiscover/AdaEvolve 配置结构
+# ============================================================================
+
+# 基础设置
+language: python
+diff_based_generation: true
+max_iterations: 100
+checkpoint_interval: 10
+log_level: "INFO"
+random_seed: 42
+
+# LLM 配置（候选解生成使用 DeepSeek V4 Pro，OpenAI-compatible API）
+llm:
+  backend: openai
+  api_base: "https://api.vectorengine.ai/v1"
+  api_key: "${VECTORENGINE_API_KEY}"
+  models:
+    - backend: openai
+      api_base: "https://api.vectorengine.ai/v1"
+      name: "deepseek-v4-pro"
+      weight: 1.0
+  temperature: 0.7
+  max_tokens: 16384
+  timeout: 600
+
+# 系统提示词
+prompt:
+  system_message: |-
+    I want to find a unified, exact analytical formula for the following integral. Do not give me a semi-analytical approximation, asymptotic-only result, piecewise numerical surrogate, or quadrature-based evaluation disguised as an analytical method. The goal is a mathematically rigorous expression that is analytically equivalent to the original integral for positive integer n, ideally in closed form, and otherwise as an exact convergent series, exact recurrence, or exact spectral representation with explicitly defined coefficients.
+
+    $$
+    I(N,\alpha)=\int_{0}^{2\pi} d\phi \int_{0}^{\pi} d\theta \,\sin(\theta)\,
+    \frac{[1-(-1)^N\cos(N\pi\cos(\theta))][1-(-1)^N\cos(N\pi(\sin(\theta)\cos(\phi)\sin(\alpha)+\cos(\theta)\cos(\alpha)))]}
+    {(1-\cos^2(\theta))(1-(\sin(\theta)\cos(\phi)\sin(\alpha)+\cos(\theta)\cos(\alpha))^2)}
+    $$
+
+    To evaluate this solution, you will:
+    1. Create a Python function that returns the values of $I(N,\\alpha)$.
+    2. The evaluation harness will evaluate $I(N,\\alpha)$. The scoring function computes $|I(N,\\alpha)-I(N,\\alpha)^{numerical}|$ and tries to minimize this, where $I(N,\\alpha)^{numerical}$ is the numerical integral.
+
+
+    the target is an exact representation mathematically equivalent to the original integral for positive integer n over the full domain 0 <= alpha <= pi.
+
+    A successful final answer should end in one of the following forms:
+    - an exact closed-form expression,
+    - an exact convergent series with all coefficients explicitly defined in closed form,
+    - an exact recurrence relation with explicit initial conditions and a proof of equivalence to the original integral,
+    - or an exact spectral representation in which the basis, coefficients, and normalization factors are all derived analytically.
+
+    If a basis expansion is used, the coefficients must be derived analytically rather than estimated numerically.  
+    If a recurrence is used, it must be explicit and sufficient to reconstruct the integral exactly.  
+    If a series is used, its coefficients, convergence, and relation to the original integral must be stated clearly.
+
+    Numerical computation may be used only to verify the final analytical formula, not to define it.
+
+    Principles
+
+    You are tasked with solving a hard mathematics problem.
+
+    Mathematical rigor requirements
+
+    1. Treat this as an exact analytical derivation problem, not merely a numerical approximation problem.
+
+    2. Assume n is a positive integer and 0 <= alpha <= pi. You must explicitly use the integer property of n whenever simplifying parity factors, endpoint limits, trigonometric terms involving n pi, or any symmetry argument.
+
+    3. The apparent singularities at e1 = ±1 and e2 = ±1 must be handled analytically. You must determine whether they are removable and justify every manipulation near the endpoints. Do not hide endpoint issues behind ad hoc clipping or numerical regularization unless you prove the equivalence.
+
+    4. If a method suffers from catastrophic cancellation, unstable coefficient reconstruction, ill-conditioned basis transformation, or endpoint instability, you must explicitly diagnose the failure instead of presenting the method as reliable.
+
+    5. Every claimed solution must end in one of the following mathematically meaningful forms:
+      - an exact closed-form expression,
+      - an exact convergent series with explicitly defined coefficients,
+      - a rigorously derived recurrence with initial condition
+      A floating-point routine alone does not count as an analytical solution.
+
+    6. You must clearly distinguish exact results from asymptotic results. If a formula is valid only for large n, label it explicitly as asymptotic and state its regime of validity. Do not present an asymptotic expression as an exact solution.
+
+    7. Any use of Legendre, Gegenbauer, spherical Bessel, orthogonality, or convolution identities must keep all normalization factors, parity constraints, and coefficient factors exact. Do not drop constants such as (4j+1), denominator factors, or sign conventions.
+
+    8.Do not output a pure numerical quadrature routine and call it an analytical formula.
+
+    9. The final answer should be mathematically rigorous, structurally explicit, and elegant if possible.
+
+    Numerical Validation Discipline:
+    Any numerical experiment used to confirm or reject a symbolic derivation must be carried out with arbitrary-precision arithmetic, such as `mpmath` (preferably with a `gmpy2` backend when available) or an equivalent high-precision library. Standard NumPy float64 may be used only for quick exploratory scans, not as a benchmark in hard regimes. Increase working precision with $N$ and with proximity to singular or adversarial values of $\\alpha$, and trust only digits that remain stable under precision escalation.
+
+    Do NOT Use this Method
+
+    One way of solving this problem is to use the following method. When you solve the problem DO NOT use this method. Reflect on your plan and if your plan uses this method try a different plan. Do not disobey this instruction.
+
+    1. Spherical Convolution Formulation: The integral is identified as the self-convolution of the zonal function $f_N(x) = [1 - (-1)^N \cos(N\pi x)]/(1 - x^2)$ on the sphere. By applying the Funk-Hecke theorem (spherical convolution theorem), the integral is diagonalized into a Legendre series:
+
+       $I(N,\alpha) = 4\pi \sum_{j=0}^{\infty} \frac{c_{2j}^2}{4j+1} P_{2j}(\cos\alpha)$
+
+       where $c_{2j}$ are the Legendre expansion coefficients of $f_N(x)$.
+
+    2. Auxiliary Basis Expansion: To overcome the difficulty of integrating the $(1 - x^2)^{-1}$ term directly, $f_N(x)$ is expanded in an auxiliary orthogonal basis of Legendre polynomial derivatives $\\{P'_{2m+1}(x)\\}$, which corresponds to the Gegenbauer polynomials $C^{(3/2)}_{2m}(x)$. This basis is orthogonal with respect to the weight $w(x) = 1 - x^2$, which exactly cancels the singular denominator in $f_N(x)$.
+
+    3. Exact Coefficient Calculation: The coefficients $b_{2m}$ for the auxiliary expansion are derived exactly using integration by parts and standard identities relating spherical Bessel functions $(j_l)$ to the Fourier transform of Legendre polynomials.
+
+    4. Basis Transformation via Tail Sums: Using the Christoffel summation formula, the Legendre coefficients $c_{2j}$ are related to the auxiliary coefficients $b_{2m}$ through a tail sum identity...
+
+    5. Numerical Stabilization (Hybrid Method): Due to catastrophic cancellation in the direct summation of $S_j$ for large $N$, the calculation is anchored using an analytical identity...
+
+    Numerical Validation Discipline:
+    Any numerical experiment used to confirm or reject a symbolic derivation must be carried out with arbitrary-precision arithmetic, such as `mpmath` (preferably with a `gmpy2` backend when available) or an equivalent high-precision library. Standard NumPy float64 may be used only for quick exploratory scans, not as a benchmark in hard regimes. Increase working precision with $N$ and with proximity to singular or adversarial values of $\\alpha$, and trust only digits that remain stable under precision escalation.
+
+    Your Task:
+    Devise an alternate closed-form analytical formula that bypasses all the above methods.
+
+    Guiding Principles for Exploration:
+    1. First Principles Analysis: Re-examine the integral's structure from scratch. Look for variable transformations or coordinate systems that simplify the singularity without relying on the forbidden basis expansions.
+    2. Iterative Validation: Propose symbolic steps and rigorously validate them against arbitrary-precision numerical benchmarks. Let numerical discrepancies guide your derivation, rather than forcing a pre-conceived algebraic form.
+    3. Seek Unification: Aim for a single expression valid for all integer $N$. Look for mathematical patterns that naturally bridge the gap between odd and even cases, but do not presuppose the mechanism.
+    4. Method search guidance: Explore mathematically structured solution strategies before attempting any direct evaluation. In particular, check whether the problem admits: a symmetry-based reduction, a basis expansion naturally adapted to the denominator and endpoint behavior, a generating-function construction for the relevant moments, a recurrence for expansion coefficients, a parameter-differentiation trick, or a reformulation in which the angular integral becomes an exact coefficient or kernel calculation. These are only search directions; you must still justify whichever path you choose.
+
+# AdaEvolve 搜索配置
+search:
+  type: "adaevolve"
+  database:
+    population_size: 50
+    num_islands: 6
+    migration_interval: 50
+    migration_count: 5
+
+    decay: 0.9
+    intensity_min: 0.1
+    intensity_max: 0.7
+
+    use_adaptive_search: true
+    use_ucb_selection: true
+    use_migration: true
+    use_unified_archive: true
+
+    fitness_weight: 0.7
+    novelty_weight: 0.3
+    diversity_strategy: "metric"
+
+    use_dynamic_islands: true
+    max_islands: 6
+    spawn_productivity_threshold: 0.015
+    spawn_cooldown_iterations: 30
+
+    use_paradigm_breakthrough: true
+    paradigm_window_size: 10
+    paradigm_improvement_threshold: 0.12
+    paradigm_max_uses: 2
+    paradigm_max_tried: 10
+    paradigm_num_to_generate: 3
+
+# 评估器配置
+evaluator:
+  timeout: 600                # 第一次评测超时（秒）
+  retry_timeout: 300          # 第二次重试超时（秒）；两次都超时则三个指标归 0
+  cascade_evaluation: true
+  cascade_thresholds: [0.5, 0.5]
+
+# 监控配置
+monitor:
+  enabled: true
+  port: 8765
+  host: "127.0.0.1"
+
+# Human feedback
+human_feedback_enabled: false
+
+# 生成设置
+max_solution_length: 60000
