@@ -6,7 +6,7 @@ client = OpenAI(
 )
 
 stream = client.chat.completions.create(
-    model="gemini-3.1-pro-preview",
+    model="deepseek-v4-pro",
     messages=[
         {"role": "user", "content": '''我要测试的内容：你是一名数学分析专家和理论物理数学方法专家。
 你的任务是评估以下积分问题候选解法的"解析度"——即解法的数学解析性、严谨性和完备性。
