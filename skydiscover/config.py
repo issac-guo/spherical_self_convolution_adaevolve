@@ -147,6 +147,7 @@ class LLMModelConfig:
     retries: Optional[int] = None
     retry_delay: Optional[int] = None
     cli_max_concurrency: Optional[int] = None
+    extra_body: Optional[Dict[str, Any]] = None
 
     # Reasoning parameters
     reasoning_effort: Optional[str] = None
@@ -247,6 +248,7 @@ class LLMConfig(LLMModelConfig):
             "retries": self.retries,
             "retry_delay": self.retry_delay,
             "cli_max_concurrency": self.cli_max_concurrency,
+            "extra_body": self.extra_body,
             "reasoning_effort": self.reasoning_effort,
         }
         self.update_model_params(shared_config)

@@ -1,0 +1,203 @@
+{
+  "num_islands": 6,
+  "current_island": 3,
+  "iteration_count": 1,
+  "global_best_score": 0.03,
+  "decay": 0.9,
+  "intensity_min": 0.1,
+  "intensity_max": 0.7,
+  "migration_interval": 50,
+  "diversity_strategy_type": "metric",
+  "use_unified_archive": true,
+  "use_adaptive_search": true,
+  "use_ucb_selection": true,
+  "fixed_intensity": 0.4,
+  "adapter": {
+    "states": [
+      {
+        "accumulated_signal": 0.18999999999999995,
+        "best_score": 0.03,
+        "improvement_count": 2,
+        "total_evaluations": 2,
+        "decay": 0.9,
+        "epsilon": 1e-08,
+        "intensity_min": 0.1,
+        "intensity_max": 0.7
+      },
+      {
+        "accumulated_signal": 0.09999999999999998,
+        "best_score": 0.0,
+        "improvement_count": 0,
+        "total_evaluations": 0,
+        "decay": 0.9,
+        "epsilon": 1e-08,
+        "intensity_min": 0.1,
+        "intensity_max": 0.7
+      },
+      {
+        "accumulated_signal": 0.09999999999999998,
+        "best_score": 0.0,
+        "improvement_count": 0,
+        "total_evaluations": 0,
+        "decay": 0.9,
+        "epsilon": 1e-08,
+        "intensity_min": 0.1,
+        "intensity_max": 0.7
+      },
+      {
+        "accumulated_signal": 0.09999999999999998,
+        "best_score": 0.0,
+        "improvement_count": 0,
+        "total_evaluations": 0,
+        "decay": 0.9,
+        "epsilon": 1e-08,
+        "intensity_min": 0.1,
+        "intensity_max": 0.7
+      },
+      {
+        "accumulated_signal": 0.09999999999999998,
+        "best_score": 0.0,
+        "improvement_count": 0,
+        "total_evaluations": 0,
+        "decay": 0.9,
+        "epsilon": 1e-08,
+        "intensity_min": 0.1,
+        "intensity_max": 0.7
+      },
+      {
+        "accumulated_signal": 0.09999999999999998,
+        "best_score": 0.0,
+        "improvement_count": 0,
+        "total_evaluations": 0,
+        "decay": 0.9,
+        "epsilon": 1e-08,
+        "intensity_min": 0.1,
+        "intensity_max": 0.7
+      }
+    ],
+    "dimension_visits": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "dimension_rewards": [
+      1.9,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "decayed_visits": [
+      1.9,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "global_best_score": 0.03,
+    "ucb_exploration": 1.41,
+    "min_visits": 3,
+    "decay": 0.9,
+    "epsilon": 1e-08
+  },
+  "island_config_names": [
+    "balanced",
+    "balanced",
+    "balanced",
+    "balanced",
+    "balanced",
+    "balanced"
+  ],
+  "islands": [
+    [
+      "103c375d-c250-4e5e-803b-19d1902ae558",
+      "9838f93f-0404-4e7e-819b-43f12ee90f0b"
+    ],
+    [
+      "933ff54a-fd0a-432a-a98a-fc7af381a984"
+    ],
+    [
+      "d9b72174-b255-4a57-9d35-40e7aa961ef0"
+    ],
+    [
+      "11d08c53-6e90-40c5-a54e-3172afb78a78"
+    ],
+    [
+      "d321673d-6374-4547-9c2d-72a6a1d0bfe1"
+    ],
+    [
+      "811878b7-74a8-4495-b45d-883e2fe0b27c"
+    ]
+  ],
+  "archive_genealogies": [
+    {
+      "parents": {
+        "103c375d-c250-4e5e-803b-19d1902ae558": [],
+        "9838f93f-0404-4e7e-819b-43f12ee90f0b": [
+          "103c375d-c250-4e5e-803b-19d1902ae558"
+        ]
+      },
+      "children": {
+        "103c375d-c250-4e5e-803b-19d1902ae558": [
+          "9838f93f-0404-4e7e-819b-43f12ee90f0b"
+        ]
+      }
+    },
+    {
+      "parents": {
+        "933ff54a-fd0a-432a-a98a-fc7af381a984": []
+      },
+      "children": {}
+    },
+    {
+      "parents": {
+        "d9b72174-b255-4a57-9d35-40e7aa961ef0": []
+      },
+      "children": {}
+    },
+    {
+      "parents": {
+        "11d08c53-6e90-40c5-a54e-3172afb78a78": []
+      },
+      "children": {}
+    },
+    {
+      "parents": {
+        "d321673d-6374-4547-9c2d-72a6a1d0bfe1": []
+      },
+      "children": {}
+    },
+    {
+      "parents": {
+        "811878b7-74a8-4495-b45d-883e2fe0b27c": []
+      },
+      "children": {}
+    }
+  ],
+  "use_dynamic_islands": true,
+  "max_islands": 6,
+  "last_spawn_iteration": -30,
+  "use_paradigm_breakthrough": true,
+  "paradigm_tracker": {
+    "window_size": 10,
+    "improvement_threshold": 0.12,
+    "max_paradigm_uses": 2,
+    "max_tried_paradigms": 10,
+    "num_paradigms_to_generate": 3,
+    "improvement_history": [
+      1.0,
+      1.0
+    ],
+    "active_paradigms": [],
+    "paradigm_usage_counts": {},
+    "current_paradigm_index": 0,
+    "tried_paradigms": [],
+    "best_score_at_paradigm_gen": 0.0,
+    "best_score_during_paradigm": 0.0
+  }
+}

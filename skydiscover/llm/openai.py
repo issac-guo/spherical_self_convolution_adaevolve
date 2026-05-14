@@ -60,6 +60,7 @@ class OpenAILLM(LLMInterface):
         self.retry_delay = model_cfg.retry_delay
         self.api_base = model_cfg.api_base
         self.api_key = model_cfg.api_key
+        self.extra_body = getattr(model_cfg, "extra_body", None)
         self.reasoning_effort = getattr(model_cfg, "reasoning_effort", None)
 
         max_retries = self.retries if self.retries is not None else 0
@@ -154,6 +155,10 @@ class OpenAILLM(LLMInterface):
             if reasoning_effort is not None:
                 params["reasoning_effort"] = reasoning_effort
 
+        extra_body = kwargs.get("extra_body", self.extra_body)
+        if extra_body:
+            params["extra_body"] = extra_body
+
         retries, retry_delay, timeout = self._resolve_retry_options(**kwargs)
 
         for attempt in range(retries + 1):
@@ -178,7 +183,24 @@ class OpenAILLM(LLMInterface):
             response = await loop.run_in_executor(
                 None, lambda: self.client.chat.completions.create(**params)
             )
-            return response.choices[0].message.content
+            choice = response.choices[0]
+            message = choice.message
+            content = message.content or ""
+            reasoning = getattr(message, "reasoning_content", None) or ""
+
+            if content:
+                return content
+
+            if reasoning:
+                raise RuntimeError(
+                    "Model returned no assistant content. "
+                    f"finish_reason={choice.finish_reason!r}, "
+                    f"reasoning_chars={len(reasoning)}. "
+                    "The model appears to have spent its completion budget on reasoning "
+                    "without producing a final answer."
+                )
+
+            return content
         except (openai.BadRequestError, openai.APIStatusError) as exc:
             # Some Azure deployments only expose the Responses API.
             # Fall back transparently when Chat Completions is unsupported.

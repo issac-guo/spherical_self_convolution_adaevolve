@@ -3,10 +3,7 @@ set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 REPO_ROOT="${SCRIPT_DIR}"
-BENCHMARK_DIR="${REPO_ROOT}/benchmarks/spherical_self_convolution"
-
-REQUESTED_ENV="${SKYDISCOVER_CONDA_ENV:-openevolve_local}"
-FALLBACK_ENV="${SKYDISCOVER_FALLBACK_ENV:-deepevolve_local}"
+BENCHMARK_DIR="${SKYDISCOVER_BENCHMARK_DIR:-${REPO_ROOT}/benchmarks/analytical_ds}"
 ITERATIONS="${SKYDISCOVER_ITERATIONS:-200}"
 ALGORITHM="${SKYDISCOVER_ALGO:-adaevolve}"
 MODEL="${SKYDISCOVER_MODEL:-}"
@@ -26,42 +23,49 @@ export ALL_PROXY=""
 export all_proxy=""
 export no_proxy=""
 
-if ! command -v conda >/dev/null 2>&1; then
-  echo "Error: conda not found in PATH" >&2
+if [[ ! -d "${BENCHMARK_DIR}" ]]; then
+  echo "Error: benchmark directory '${BENCHMARK_DIR}' not found" >&2
   exit 1
 fi
 
-choose_env() {
-  local wanted="$1"
-  local fallback="$2"
+if [[ -z "${VECTORENGINE_API_KEY:-}" && -f "${REPO_ROOT}/test_model.py" ]]; then
+  VECTORENGINE_API_KEY="$(
+    python - <<'PY'
+import ast
+from pathlib import Path
 
-  if conda env list | awk '{print $1}' | grep -qx "${wanted}"; then
-    printf '%s\n' "${wanted}"
-    return 0
-  fi
+text = Path("test_model.py").read_text(encoding="utf-8")
+tree = ast.parse(text)
+for node in ast.walk(tree):
+    if isinstance(node, ast.keyword) and node.arg == "api_key":
+        value = ast.literal_eval(node.value)
+        if value:
+            print(value)
+        break
+PY
+  )"
+  export VECTORENGINE_API_KEY
+fi
 
-  if conda env list | awk '{print $1}' | grep -qx "${fallback}"; then
-    printf '%s\n' "${fallback}"
-    return 0
-  fi
-
-  return 1
-}
-
-CONDA_ENV="$(choose_env "${REQUESTED_ENV}" "${FALLBACK_ENV}")" || {
-  echo "Error: neither '${REQUESTED_ENV}' nor fallback '${FALLBACK_ENV}' exists" >&2
+if [[ -x "${REPO_ROOT}/.venv/bin/python" ]]; then
+  RUNNER=("${REPO_ROOT}/.venv/bin/python")
+elif command -v uv >/dev/null 2>&1; then
+  RUNNER=(uv run --extra math python)
+elif command -v python >/dev/null 2>&1; then
+  RUNNER=(python)
+else
+  echo "Error: no Python runtime found (.venv/bin/python, uv, or python)" >&2
   exit 1
-}
+fi
 
 CMD=(
-  conda run --no-capture-output -n "${CONDA_ENV}"
-  python
+  "${RUNNER[@]}"
   -c
   "import sys; sys.path.insert(0, '${REPO_ROOT}'); from skydiscover.cli import main; raise SystemExit(main())"
   "${BENCHMARK_DIR}/initial_program.py"
   "${BENCHMARK_DIR}/evaluator.py"
   --config
-  "${BENCHMARK_DIR}/config_adaevolve.yaml"
+  "${BENCHMARK_DIR}/config.yaml"
   --search
   "${ALGORITHM}"
   --iterations
@@ -85,7 +89,7 @@ fi
 echo "Running spherical_self_convolution benchmark"
 echo "  repo root : ${REPO_ROOT}"
 echo "  benchmark : ${BENCHMARK_DIR}"
-echo "  conda env : ${CONDA_ENV}"
+echo "  python    : ${RUNNER[0]}"
 echo "  algorithm : ${ALGORITHM}"
 echo "  iterations: ${ITERATIONS}"
 echo "  output    : ${OUTPUT_DIR}"

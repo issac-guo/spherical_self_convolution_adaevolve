@@ -1,0 +1,45 @@
+2026-05-14 08:28:17,889 - skydiscover.search.utils.logging_utils - INFO - Logging to /Volumes/T8/Guo/spherical_self_convolution_adaevolve/outputs/spherical_self_convolution_adaevolve_20260514_082816/logs/adaevolve_20260514_082817.log
+2026-05-14 08:28:17,891 - skydiscover.search.adaevolve.database - INFO - AdaEvolveDatabase initialized: num_islands=6, decay=0.9, intensity=[0.1, 0.7], migration=True (interval=50), unified_archive=True, adaptive_search=True, ucb_selection=True, dynamic_islands=True, paradigm_breakthrough=True, multiobjective=False
+2026-05-14 08:28:17,891 - skydiscover.runner - INFO - Runner ready: search=adaevolve, program=/Volumes/T8/Guo/spherical_self_convolution_adaevolve/benchmarks/analytical_ds/initial_program.py
+2026-05-14 08:28:17,931 - skydiscover.llm - INFO - OpenAI LLM: deepseek-v4-pro
+2026-05-14 08:28:18,001 - skydiscover.evaluation.evaluator - INFO - Initialized evaluator with /Volumes/T8/Guo/spherical_self_convolution_adaevolve/benchmarks/analytical_ds/evaluator.py
+2026-05-14 08:28:18,001 - skydiscover.search.default_discovery_controller - INFO - DiscoveryController initialized: num_context_programs=4
+2026-05-14 08:28:18,015 - skydiscover.search.adaevolve.controller - INFO - Paradigm LLM: using guide_models [deepseek-v4-pro]
+2026-05-14 08:28:18,016 - skydiscover.search.adaevolve.controller - INFO - AdaEvolveController initialized (language=python, paradigm_breakthrough=True)
+2026-05-14 08:28:18,016 - skydiscover.runner - INFO - Adding initial program to database
+2026-05-14 08:28:23,386 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-14 08:28:30,528 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-14 08:28:30,530 - skydiscover.evaluation.evaluator - INFO - Evaluated program 1d2dbb3b-9b62-41c2-8f73-475710ffdad6 in 12.51s: combined_score=0.0000, accuracy_score=0.0000, analytical_score=0.0000, small_N_accuracy_score=0.0000, large_N_accuracy_score=0.0000
+2026-05-14 08:28:30,539 - skydiscover.extras.monitor.server - INFO - Monitor server started → http://localhost:8765/
+2026-05-14 08:28:30,539 - skydiscover.runner - INFO - Live monitor: http://localhost:8765/
+2026-05-14 08:28:30,539 - skydiscover.runner - INFO - Human feedback is disabled
+2026-05-14 08:28:30,539 - skydiscover.extras.monitor.server - INFO - AI summary configured: model=gpt-5-mini, top_k=3, interval=manual, api_key=set
+2026-05-14 08:28:30,540 - skydiscover.runner - INFO - Pushed 1 existing program(s) to monitor
+2026-05-14 08:28:30,540 - skydiscover.search.base_database - INFO - Database has 1 programs, best program score is combined_score=0.0000, accuracy_score=0.0000, analytical_score=0.0000, small_N_accuracy_score=0.0000, large_N_accuracy_score=0.0000
+2026-05-14 08:28:30,540 - skydiscover.search.adaevolve.controller - INFO - AdaEvolve: Running 5 iterations across 6 islands
+2026-05-14 08:28:30,540 - skydiscover.search.adaevolve.controller - INFO - AdaEvolve iteration stats will be logged to: /Volumes/T8/Guo/spherical_self_convolution_adaevolve/outputs/spherical_self_convolution_adaevolve_20260514_082816/adaevolve_iteration_stats_20260514_082830.jsonl
+2026-05-14 08:28:30,541 - skydiscover.search.adaevolve.controller - INFO - Seeded island 1
+2026-05-14 08:28:30,541 - skydiscover.search.adaevolve.controller - INFO - Seeded island 2
+2026-05-14 08:28:30,541 - skydiscover.search.adaevolve.controller - INFO - Seeded island 3
+2026-05-14 08:28:30,541 - skydiscover.search.adaevolve.controller - INFO - Seeded island 4
+2026-05-14 08:28:30,542 - skydiscover.search.adaevolve.controller - INFO - Seeded island 5
+2026-05-14 08:29:32,984 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-14 08:30:30,326 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-14 08:30:34,093 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-14 08:30:38,823 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-14 08:30:38,825 - skydiscover.evaluation.evaluator - INFO - Evaluated program e09c1ed3-0566-4f19-a710-4fbd9896a24e in 8.50s: combined_score=0.0000, accuracy_score=0.0000, analytical_score=0.0000, small_N_accuracy_score=0.0000, large_N_accuracy_score=0.0000
+2026-05-14 08:30:38,826 - skydiscover.search.adaevolve.controller - INFO - Iteration 1: Program e09c1ed3 (parent: 1d2dbb3b) completed in 65.83s (llm: 57.34s, eval: 8.50s)
+2026-05-14 08:30:38,826 - skydiscover.search.adaevolve.controller - INFO - Metrics: combined_score=0.0000, accuracy_score=0.0000, analytical_score=0.0000, small_N_accuracy_score=0.0000, large_N_accuracy_score=0.0000
+2026-05-14 08:31:30,785 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-14 08:31:34,560 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-14 08:32:39,025 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-14 08:32:39,027 - skydiscover.evaluation.evaluator - INFO - Evaluated program ad529d35-3143-40d8-8f7b-c2fe3afd22e9 in 68.24s: combined_score=0.2550, accuracy_score=0.0000, analytical_score=0.8500, small_N_accuracy_score=0.0000, large_N_accuracy_score=0.0000
+2026-05-14 08:32:39,028 - skydiscover.search.adaevolve.controller - INFO - Iteration 2: Program ad529d35 (parent: 706e0789) completed in 120.20s (llm: 51.96s, eval: 68.24s)
+2026-05-14 08:32:39,028 - skydiscover.search.adaevolve.controller - INFO - Metrics: combined_score=0.2550, accuracy_score=0.0000, analytical_score=0.8500, small_N_accuracy_score=0.0000, large_N_accuracy_score=0.0000
+2026-05-14 08:32:39,029 - skydiscover.search.adaevolve.controller - INFO - New best solution found at iteration 2
+2026-05-14 08:33:33,839 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-14 08:33:37,719 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-14 08:33:44,543 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-14 08:33:44,546 - skydiscover.evaluation.evaluator - INFO - Evaluated program 05c70e09-63c4-4339-bcd9-a0e517511095 in 10.18s: combined_score=0.1800, accuracy_score=0.0000, analytical_score=0.6000, small_N_accuracy_score=0.0000, large_N_accuracy_score=0.0000
+2026-05-14 08:33:44,547 - skydiscover.search.adaevolve.controller - INFO - Iteration 3: Program 05c70e09 (parent: 1d2dbb3b) completed in 65.52s (llm: 55.33s, eval: 10.18s)
+2026-05-14 08:33:44,547 - skydiscover.search.adaevolve.controller - INFO - Metrics: combined_score=0.1800, accuracy_score=0.0000, analytical_score=0.6000, small_N_accuracy_score=0.0000, large_N_accuracy_score=0.0000

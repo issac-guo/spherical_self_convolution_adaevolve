@@ -1,0 +1,29 @@
+2026-05-14 07:33:20,819 - skydiscover.search.utils.logging_utils - INFO - Logging to /Volumes/T8/Guo/spherical_self_convolution_adaevolve/outputs/spherical_self_convolution_adaevolve_20260514_073319/logs/adaevolve_20260514_073320.log
+2026-05-14 07:33:20,820 - skydiscover.search.adaevolve.database - INFO - AdaEvolveDatabase initialized: num_islands=6, decay=0.9, intensity=[0.1, 0.7], migration=True (interval=50), unified_archive=True, adaptive_search=True, ucb_selection=True, dynamic_islands=True, paradigm_breakthrough=True, multiobjective=False
+2026-05-14 07:33:20,820 - skydiscover.runner - INFO - Runner ready: search=adaevolve, program=/Volumes/T8/Guo/spherical_self_convolution_adaevolve/benchmarks/analytical_ds/initial_program.py
+2026-05-14 07:33:20,878 - skydiscover.llm - INFO - OpenAI LLM: deepseek-v4-pro
+2026-05-14 07:33:21,055 - skydiscover.evaluation.evaluator - INFO - Initialized evaluator with /Volumes/T8/Guo/spherical_self_convolution_adaevolve/benchmarks/analytical_ds/evaluator.py
+2026-05-14 07:33:21,055 - skydiscover.search.default_discovery_controller - INFO - DiscoveryController initialized: num_context_programs=4
+2026-05-14 07:33:21,070 - skydiscover.search.adaevolve.controller - INFO - Paradigm LLM: using guide_models [deepseek-v4-pro]
+2026-05-14 07:33:21,071 - skydiscover.search.adaevolve.controller - INFO - AdaEvolveController initialized (language=python, paradigm_breakthrough=True)
+2026-05-14 07:33:21,071 - skydiscover.runner - INFO - Adding initial program to database
+2026-05-14 07:33:26,564 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-14 07:33:32,352 - httpx - INFO - HTTP Request: POST https://api.vectorengine.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-14 07:33:32,354 - skydiscover.evaluation.evaluator - INFO - Evaluated program 7275ef75-5c1f-4dd8-9d41-cca687bbd181 in 11.28s: combined_score=0.0000, accuracy_score=0.0000, analytical_score=0.0000, small_N_accuracy_score=0.0000, large_N_accuracy_score=0.0000
+2026-05-14 07:33:32,370 - skydiscover.extras.monitor.server - INFO - Monitor server started → http://localhost:8765/
+2026-05-14 07:33:32,374 - skydiscover.runner - INFO - Live monitor: http://localhost:8765/
+2026-05-14 07:33:32,374 - skydiscover.runner - INFO - Human feedback is disabled
+2026-05-14 07:33:32,374 - skydiscover.extras.monitor.server - INFO - AI summary configured: model=gpt-5-mini, top_k=3, interval=manual, api_key=set
+2026-05-14 07:33:32,374 - skydiscover.runner - INFO - Pushed 1 existing program(s) to monitor
+2026-05-14 07:33:32,375 - skydiscover.search.base_database - INFO - Database has 1 programs, best program score is combined_score=0.0000, accuracy_score=0.0000, analytical_score=0.0000, small_N_accuracy_score=0.0000, large_N_accuracy_score=0.0000
+2026-05-14 07:33:32,375 - skydiscover.search.adaevolve.controller - INFO - AdaEvolve: Running 1 iterations across 6 islands
+2026-05-14 07:33:32,375 - skydiscover.search.adaevolve.controller - INFO - AdaEvolve iteration stats will be logged to: /Volumes/T8/Guo/spherical_self_convolution_adaevolve/outputs/spherical_self_convolution_adaevolve_20260514_073319/adaevolve_iteration_stats_20260514_073332.jsonl
+2026-05-14 07:33:32,375 - skydiscover.search.adaevolve.controller - INFO - Seeded island 1
+2026-05-14 07:33:32,375 - skydiscover.search.adaevolve.controller - INFO - Seeded island 2
+2026-05-14 07:33:32,375 - skydiscover.search.adaevolve.controller - INFO - Seeded island 3
+2026-05-14 07:33:32,375 - skydiscover.search.adaevolve.controller - INFO - Seeded island 4
+2026-05-14 07:33:32,375 - skydiscover.search.adaevolve.controller - INFO - Seeded island 5
+2026-05-14 07:35:15,375 - openai._base_client - INFO - Retrying request to /chat/completions in 0.454314 seconds
+2026-05-14 07:38:15,373 - openai._base_client - INFO - Retrying request to /chat/completions in 0.753130 seconds
+2026-05-14 07:38:40,239 - skydiscover.runner - INFO - Signal 15 received, shutting down...
+2026-05-14 07:38:40,239 - skydiscover.search.default_discovery_controller - INFO - Graceful shutdown requested...

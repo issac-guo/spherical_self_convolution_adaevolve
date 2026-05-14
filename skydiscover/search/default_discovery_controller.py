@@ -128,12 +128,19 @@ class DiscoveryController:
         """
         from skydiscover.search.utils.discovery_utils import load_evaluator_code
 
+        ctx = self.config.context_builder
+        existing = ctx.system_message or ""
+
+        # If the benchmark already provides a full custom system prompt, avoid
+        # prepending the entire evaluator source on top of it. Large evaluator
+        # files can bloat requests and make generation unreliable.
+        if existing and existing not in ("system_message", "evaluator_system_message"):
+            return
+
         task_description = load_evaluator_code(self.evaluation_file)
         if not task_description:
             return
 
-        ctx = self.config.context_builder
-        existing = ctx.system_message or ""
         # Prepend the task description so the LLM always sees it.
         ctx.system_message = (
             f"# Task Description\n\n{task_description}\n\n{existing}"
